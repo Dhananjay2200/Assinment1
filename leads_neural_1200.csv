@@ -1,0 +1,1201 @@
+Name,Title,Company,Location,Funding,Published_Liver_Paper,Uses_InVitro,Interested
+Alex Kumar,Senior Scientist,LiverDx,New Jersey,Series B,Yes,No,0
+Alex Wilson,Director of Toxicology,NeoThera,Texas,Grant,No,Yes,1
+John Chen,Senior Scientist,CellMatrix,Cambridge MA,Series B,No,Yes,0
+Wei Desai,Director of Toxicology,PharmaNova,New Jersey,Series C,No,No,1
+Michael Kumar,VP Drug Safety,BioTechX,Paris,Grant,No,Yes,0
+Daniel Muller,VP Drug Safety,NextWave Bio,San Diego,Seed,Yes,Yes,0
+Ravi Malhotra,VP Drug Safety,NextWave Bio,Bay Area,Series C,No,Yes,1
+Alex Garcia,Principal Scientist,NextWave Bio,San Diego,Public,Yes,No,1
+Ravi Chen,Junior Scientist,LiverDx,Zurich,Series A,No,No,0
+Sarah Desai,VP Preclinical Research,InVitroX,UK Golden Triangle,None,Yes,Yes,1
+John Iyer,Research Scientist,PrecisionBio,Cambridge MA,Public,No,No,0
+Ravi Verma,Junior Scientist,DrugCore,Germany,Series B,No,Yes,1
+Priya Desai,Postdoctoral Fellow,HepatoTech,Paris,Seed,No,No,0
+Daniel Iyer,VP Drug Safety,OncoGenix,India,Public,Yes,No,1
+Emily Desai,Postdoctoral Fellow,InVitroX,Boston,Grant,No,Yes,0
+Laura Garcia,Research Scientist,BioTechX,Basel,Series C,No,No,1
+Alex Johnson,Junior Scientist,OncoGenix,Paris,Public,No,No,1
+Alex Chen,Principal Scientist,BioSphere,UK Golden Triangle,Seed,No,No,1
+Ravi Singh,Scientist II,BioTechX,Germany,Grant,Yes,Yes,1
+Ananya Singh,Principal Scientist,PharmaNova,India,None,No,Yes,1
+Olivia Jain,VP Preclinical Research,PrecisionBio,Basel,Grant,Yes,No,1
+Arjun Muller,Research Fellow,BioSphere,Boston,Series A,No,Yes,1
+Sarah Chen,Senior Scientist,NeoThera,India,None,Yes,No,1
+Wei Desai,Research Scientist,PharmaNova,Boston,Public,Yes,No,1
+Chen Nguyen,Senior Scientist,NeoThera,New Jersey,Seed,No,Yes,0
+Wei Lee,Research Associate,DrugCore,Zurich,Public,Yes,No,0
+Alex Patel,Research Fellow,BioSphere,San Diego,Series C,Yes,Yes,1
+Maria Kumar,Head of Toxicology,OncoGenix,Cambridge MA,Seed,Yes,Yes,1
+Lucas Kumar,Principal Scientist,DrugCore,Paris,Grant,Yes,Yes,1
+Daniel Verma,Scientist II,OncoGenix,Paris,Series B,No,Yes,0
+Lucas Jain,Research Scientist,PharmaNova,Cambridge MA,Seed,No,Yes,1
+Kevin Lee,Scientist II,OncoGenix,Texas,Series C,No,No,1
+Alex Lee,Postdoctoral Fellow,NextWave Bio,Cambridge MA,Seed,No,Yes,0
+Laura Malhotra,Research Associate,NeoThera,Zurich,Series A,No,Yes,0
+Ananya Kumar,VP Preclinical Research,NextWave Bio,New Jersey,Series C,Yes,Yes,1
+Emily Muller,Junior Scientist,InVitroX,Zurich,Seed,Yes,No,1
+Kevin Jain,Senior Scientist,InVitroX,Bay Area,None,No,Yes,1
+Kevin Chen,Senior Scientist,NextWave Bio,Basel,Seed,No,Yes,1
+John Garcia,Scientist II,OncoGenix,Bay Area,Seed,No,No,0
+Sarah Rossi,Junior Scientist,OncoGenix,Zurich,Series C,No,Yes,1
+Kevin Lee,Director of Toxicology,NeoThera,Basel,Series B,Yes,No,0
+Daniel Mehta,Head of Preclinical Safety,NextWave Bio,India,Series C,No,No,1
+Olivia Rossi,Scientist II,BioTechX,Cambridge MA,Series A,No,Yes,0
+Priya Verma,Scientist II,LiverDx,Basel,Series C,No,No,0
+Michael Mehta,VP Preclinical Research,DrugCore,Cambridge MA,Grant,No,Yes,1
+Laura Iyer,Postdoctoral Fellow,HepatoTech,Paris,None,No,No,0
+Sophie Brown,Research Scientist,LiverDx,Germany,Grant,Yes,No,0
+Olivia Malhotra,Head of Toxicology,NextWave Bio,San Diego,Series C,Yes,No,0
+Emily Kumar,Research Scientist,HepatoTech,India,Grant,No,No,0
+Michael Johnson,Scientist II,BioTechX,Boston,Seed,Yes,Yes,1
+Olivia Chen,Director Safety Assessment,BioSphere,Zurich,Seed,Yes,Yes,1
+Priya Wilson,Research Scientist,NeoThera,Bay Area,None,No,No,1
+John Muller,Research Fellow,NextWave Bio,India,Series B,No,Yes,1
+Maria Wilson,Postdoctoral Fellow,InVitroX,Texas,Public,No,No,0
+Maria Nguyen,Research Fellow,NextWave Bio,Basel,Seed,Yes,No,0
+Alex Kumar,Director of Toxicology,OncoGenix,Bay Area,Series B,Yes,Yes,1
+Alex Muller,VP Preclinical Research,DrugCore,Boston,Series B,Yes,Yes,1
+Olivia Verma,Director Safety Assessment,PrecisionBio,Boston,Seed,Yes,Yes,1
+Alex Desai,Postdoctoral Fellow,LiverDx,Basel,Seed,No,No,0
+Sophie Brown,Scientist II,PrecisionBio,Bay Area,Series A,Yes,Yes,1
+Arjun Johnson,Junior Scientist,PrecisionBio,Bay Area,Grant,No,Yes,0
+Sophie Rossi,Director Safety Assessment,DrugCore,UK Golden Triangle,Public,Yes,No,1
+Sarah Kumar,Research Fellow,NextWave Bio,Boston,Grant,Yes,No,1
+Chen Smith,Research Associate,LiverDx,Basel,Series A,No,Yes,1
+Priya Brown,Scientist II,HepatoTech,Cambridge MA,Series B,No,No,0
+Ravi Jain,Scientist II,BioSphere,Paris,Public,No,No,0
+Olivia Patel,VP Preclinical Research,CellMatrix,India,Seed,No,No,1
+Chen Smith,Scientist II,DrugCore,San Diego,None,Yes,No,1
+Daniel Malhotra,Research Scientist,InVitroX,Texas,Public,Yes,No,0
+Wei Garcia,Scientist II,PrecisionBio,Germany,Series B,No,Yes,1
+Michael Mehta,Research Scientist,HepatoTech,San Diego,Public,No,Yes,1
+Michael Kumar,Head of Toxicology,NeoThera,Zurich,Series C,Yes,Yes,1
+Amit Kumar,Principal Scientist,HepatoTech,Basel,None,No,No,0
+Kevin Wilson,Principal Scientist,BioSphere,India,Grant,Yes,Yes,1
+Michael Singh,VP Preclinical Research,PharmaNova,Zurich,Series C,Yes,Yes,1
+Maria Malhotra,Principal Scientist,HepatoTech,Cambridge MA,None,Yes,No,1
+John Rossi,Postdoctoral Fellow,BioTechX,Boston,Series B,No,No,0
+Olivia Lee,Principal Scientist,PrecisionBio,Texas,Seed,No,No,0
+Ravi Verma,Principal Scientist,PrecisionBio,Cambridge MA,Series C,No,No,0
+Sarah Smith,Senior Scientist,InVitroX,New Jersey,Seed,Yes,Yes,1
+Olivia Wilson,Principal Scientist,HepatoTech,Germany,Public,No,No,0
+Ravi Brown,Senior Scientist,NeoThera,Bay Area,Series B,No,Yes,0
+Ananya Garcia,Principal Scientist,HepatoTech,Zurich,Public,No,Yes,1
+Olivia Chen,Director Safety Assessment,DrugCore,Cambridge MA,Series B,No,No,1
+Laura Malhotra,Principal Scientist,BioSphere,Germany,Seed,Yes,Yes,0
+Daniel Iyer,Research Fellow,InVitroX,Texas,None,Yes,Yes,1
+Ravi Garcia,Senior Scientist,NextWave Bio,Germany,None,No,Yes,0
+Emily Nguyen,Senior Scientist,InVitroX,Paris,None,No,No,0
+Ravi Nguyen,Scientist II,CellMatrix,New Jersey,Grant,Yes,No,1
+Laura Verma,VP Preclinical Research,InVitroX,Boston,Series B,Yes,Yes,1
+Maria Sharma,Scientist II,NextWave Bio,India,Series A,No,Yes,1
+Wei Patel,Senior Scientist,NeoThera,UK Golden Triangle,Series C,No,Yes,1
+Lucas Garcia,Scientist II,BioSphere,Bay Area,None,Yes,Yes,1
+Priya Muller,Director of Toxicology,PharmaNova,Paris,Series A,Yes,No,1
+Chen Nguyen,Research Fellow,NeoThera,Texas,Series C,No,Yes,0
+Ravi Rossi,Research Scientist,DrugCore,San Diego,Grant,Yes,No,1
+Olivia Nguyen,Postdoctoral Fellow,OncoGenix,Texas,Series C,No,No,0
+Nina Chen,Scientist II,BioSphere,Basel,Seed,Yes,Yes,1
+Sophie Verma,Principal Scientist,NextWave Bio,Paris,Public,Yes,No,0
+Priya Muller,Research Fellow,PharmaNova,India,Series B,No,No,0
+Ravi Nguyen,Junior Scientist,HepatoTech,San Diego,Public,No,No,0
+Alex Verma,Research Scientist,CellMatrix,Paris,Seed,No,No,0
+Laura Garcia,Research Scientist,BioSphere,Cambridge MA,Series A,No,Yes,0
+Laura Sharma,Senior Scientist,BioTechX,San Diego,None,No,No,0
+Olivia Brown,Postdoctoral Fellow,OncoGenix,Bay Area,Public,Yes,No,0
+Sarah Muller,Director Safety Assessment,NextWave Bio,UK Golden Triangle,Series B,Yes,Yes,1
+Emily Kumar,Senior Scientist,PrecisionBio,San Diego,Public,No,No,0
+Laura Chen,Postdoctoral Fellow,DrugCore,Texas,Public,No,No,0
+Amit Verma,Director Safety Assessment,HepatoTech,Boston,Grant,Yes,Yes,1
+Laura Garcia,Senior Scientist,LiverDx,San Diego,None,No,No,0
+John Smith,Head of Preclinical Safety,NextWave Bio,Paris,None,No,No,1
+Laura Singh,Director Safety Assessment,BioSphere,New Jersey,Series C,No,Yes,1
+Emily Rossi,Head of Preclinical Safety,PrecisionBio,UK Golden Triangle,Series C,Yes,No,1
+Sarah Verma,Scientist II,InVitroX,San Diego,Public,No,Yes,0
+Daniel Jain,Director Safety Assessment,DrugCore,Paris,Grant,Yes,Yes,1
+Alex Singh,Junior Scientist,LiverDx,Basel,Public,Yes,No,0
+Ananya Patel,Research Scientist,HepatoTech,Texas,Series C,No,Yes,0
+Alex Wilson,Head of Preclinical Safety,LiverDx,Zurich,Series B,No,Yes,0
+Daniel Patel,Research Scientist,BioSphere,San Diego,Seed,No,No,0
+Kevin Desai,Director Safety Assessment,NextWave Bio,San Diego,Seed,No,No,0
+Ravi Chen,VP Drug Safety,NextWave Bio,Paris,Series A,No,No,1
+Olivia Chen,Senior Scientist,PharmaNova,India,Series C,Yes,Yes,1
+Lucas Sharma,Head of Preclinical Safety,HepatoTech,Bay Area,Series B,No,Yes,0
+Amit Mehta,Postdoctoral Fellow,NeoThera,Germany,Series A,No,Yes,0
+Ravi Nguyen,Head of Preclinical Safety,PrecisionBio,San Diego,Series B,No,Yes,1
+Maria Lee,Senior Scientist,PrecisionBio,Paris,Series B,No,Yes,1
+Chen Muller,Junior Scientist,PharmaNova,Cambridge MA,Seed,No,No,0
+Nina Verma,Head of Preclinical Safety,LiverDx,India,Series C,No,Yes,1
+Alex Chen,Head of Toxicology,DrugCore,Texas,Series A,No,Yes,1
+Nina Wilson,Research Fellow,CellMatrix,Paris,Public,No,No,0
+Ravi Wilson,Head of Preclinical Safety,PharmaNova,Zurich,Public,Yes,No,1
+Priya Wilson,Principal Scientist,CellMatrix,Paris,Grant,No,No,0
+Laura Mehta,Research Fellow,PharmaNova,Germany,None,Yes,Yes,0
+Alex Mehta,Principal Scientist,PharmaNova,UK Golden Triangle,Series B,No,Yes,0
+Alex Sharma,Research Scientist,LiverDx,Paris,Seed,No,No,0
+Nina Mehta,Postdoctoral Fellow,BioTechX,Bay Area,Series C,No,Yes,1
+Maria Chen,Research Fellow,DrugCore,New Jersey,None,No,Yes,1
+Lucas Kumar,Principal Scientist,BioTechX,Bay Area,None,Yes,No,1
+Chen Malhotra,Head of Toxicology,PrecisionBio,New Jersey,Series A,Yes,Yes,1
+Olivia Nguyen,Head of Toxicology,InVitroX,Paris,Public,Yes,Yes,1
+Michael Johnson,Head of Preclinical Safety,HepatoTech,UK Golden Triangle,Grant,Yes,Yes,1
+Sarah Iyer,Director of Toxicology,InVitroX,Paris,Public,Yes,Yes,1
+Ravi Singh,Junior Scientist,LiverDx,New Jersey,None,Yes,Yes,0
+Lucas Muller,Research Scientist,BioSphere,San Diego,Public,Yes,Yes,1
+Laura Singh,Director of Toxicology,NeoThera,San Diego,Grant,Yes,Yes,1
+Kevin Mehta,Junior Scientist,BioSphere,Paris,Series A,No,Yes,0
+Ravi Brown,Research Associate,NextWave Bio,Texas,Series C,Yes,Yes,1
+Nina Singh,Research Scientist,OncoGenix,Texas,Grant,No,No,0
+Maria Kumar,Director Safety Assessment,HepatoTech,Texas,Seed,Yes,Yes,1
+Ravi Malhotra,Senior Scientist,LiverDx,India,Series C,Yes,No,1
+Lucas Nguyen,Senior Scientist,InVitroX,Bay Area,Seed,Yes,Yes,1
+Maria Brown,Research Fellow,BioTechX,Basel,Seed,Yes,No,1
+Laura Verma,Research Scientist,DrugCore,San Diego,Grant,Yes,Yes,0
+Alex Verma,Senior Scientist,HepatoTech,UK Golden Triangle,None,No,Yes,0
+Laura Verma,Principal Scientist,OncoGenix,Germany,Grant,No,No,1
+John Iyer,Senior Scientist,PharmaNova,Paris,Public,No,Yes,1
+Chen Chen,Scientist II,NeoThera,Bay Area,Series C,Yes,Yes,1
+Maria Patel,VP Drug Safety,NextWave Bio,San Diego,Series A,No,No,0
+Lucas Brown,Research Associate,BioSphere,Texas,Series B,Yes,No,0
+Wei Garcia,VP Drug Safety,InVitroX,Basel,Series B,No,Yes,1
+Wei Muller,Director Safety Assessment,HepatoTech,New Jersey,Series B,No,No,0
+Daniel Patel,Research Scientist,NextWave Bio,Texas,Seed,Yes,No,0
+Emily Rossi,Junior Scientist,PrecisionBio,India,Grant,No,Yes,0
+Amit Wilson,Director Safety Assessment,BioTechX,New Jersey,Series B,No,No,1
+Priya Singh,Principal Scientist,OncoGenix,Bay Area,Series A,Yes,Yes,1
+Lucas Sharma,Director Safety Assessment,PharmaNova,Boston,Series B,No,Yes,1
+Laura Garcia,Head of Preclinical Safety,HepatoTech,Cambridge MA,None,No,Yes,1
+Chen Malhotra,Director Safety Assessment,InVitroX,Boston,Grant,Yes,Yes,1
+Sarah Jain,Principal Scientist,DrugCore,Bay Area,Series C,No,No,0
+Maria Iyer,Senior Scientist,InVitroX,Boston,Series C,Yes,No,0
+Amit Mehta,Research Scientist,PharmaNova,San Diego,Public,No,Yes,1
+John Patel,VP Preclinical Research,CellMatrix,India,Seed,Yes,No,1
+Chen Brown,VP Preclinical Research,OncoGenix,Cambridge MA,Seed,No,No,1
+Ananya Singh,Research Scientist,HepatoTech,India,Series B,Yes,Yes,1
+Ananya Singh,Research Scientist,HepatoTech,Cambridge MA,Seed,No,Yes,1
+Nina Brown,Research Fellow,PrecisionBio,Zurich,None,No,No,0
+Emily Desai,Scientist II,HepatoTech,San Diego,None,No,No,0
+Emily Muller,VP Drug Safety,CellMatrix,Texas,Series C,Yes,No,1
+Ananya Kumar,VP Drug Safety,NextWave Bio,Paris,Public,Yes,No,1
+Wei Patel,Principal Scientist,OncoGenix,Cambridge MA,Series B,No,No,0
+John Muller,VP Preclinical Research,CellMatrix,San Diego,Public,No,Yes,1
+Daniel Garcia,Senior Scientist,PharmaNova,Boston,Grant,No,Yes,0
+Wei Chen,Research Scientist,LiverDx,UK Golden Triangle,Grant,Yes,No,0
+Wei Kumar,Research Scientist,NextWave Bio,San Diego,Series B,No,Yes,1
+Emily Mehta,Senior Scientist,InVitroX,Basel,Series C,No,No,0
+Alex Jain,Head of Preclinical Safety,CellMatrix,Texas,Series B,No,Yes,1
+Chen Iyer,Research Associate,DrugCore,New Jersey,Series A,Yes,Yes,0
+Maria Mehta,Junior Scientist,OncoGenix,India,Series C,No,Yes,1
+Ananya Smith,Principal Scientist,InVitroX,Bay Area,Series B,No,No,0
+Maria Lee,Head of Preclinical Safety,PharmaNova,UK Golden Triangle,None,Yes,No,1
+Maria Brown,Head of Toxicology,LiverDx,Germany,None,Yes,Yes,1
+Ananya Sharma,VP Preclinical Research,PharmaNova,Boston,Grant,Yes,No,1
+Amit Nguyen,Postdoctoral Fellow,NextWave Bio,India,Seed,No,No,0
+Wei Kumar,VP Drug Safety,BioSphere,Boston,Seed,No,Yes,1
+Nina Mehta,Director Safety Assessment,DrugCore,Bay Area,Series B,Yes,Yes,1
+John Smith,Junior Scientist,BioTechX,UK Golden Triangle,Public,Yes,No,0
+Olivia Singh,Research Fellow,NeoThera,Bay Area,Seed,No,No,0
+Sophie Iyer,Research Scientist,PrecisionBio,Basel,Series C,Yes,Yes,1
+Chen Lee,VP Drug Safety,InVitroX,Boston,Series C,Yes,No,1
+Kevin Patel,Research Fellow,DrugCore,Boston,Series C,No,No,1
+Alex Rossi,Principal Scientist,LiverDx,Paris,Series C,Yes,Yes,1
+Alex Mehta,Principal Scientist,OncoGenix,Basel,Public,No,No,0
+Chen Iyer,Research Scientist,PrecisionBio,Bay Area,Series A,Yes,No,0
+Lucas Lee,Principal Scientist,LiverDx,San Diego,Grant,Yes,Yes,1
+Nina Smith,Research Scientist,DrugCore,Germany,Series C,No,Yes,0
+Olivia Jain,VP Preclinical Research,NeoThera,Zurich,None,Yes,No,0
+Sophie Johnson,Director Safety Assessment,NextWave Bio,Basel,None,No,No,1
+Arjun Chen,VP Preclinical Research,DrugCore,India,Series A,Yes,Yes,1
+Maria Chen,Research Fellow,InVitroX,San Diego,None,No,No,0
+Alex Singh,Research Fellow,InVitroX,San Diego,Series C,No,No,0
+Laura Garcia,Scientist II,HepatoTech,UK Golden Triangle,Series B,No,Yes,0
+Daniel Lee,Research Scientist,PharmaNova,Germany,Series C,Yes,No,1
+John Lee,Research Scientist,BioTechX,UK Golden Triangle,Public,No,No,0
+Michael Chen,Junior Scientist,InVitroX,UK Golden Triangle,Public,No,No,0
+Ananya Iyer,Postdoctoral Fellow,NeoThera,Paris,Grant,No,Yes,1
+John Sharma,Director of Toxicology,InVitroX,Bay Area,None,Yes,Yes,1
+Laura Patel,Research Scientist,PharmaNova,Paris,Series B,No,Yes,1
+Ananya Verma,Senior Scientist,PrecisionBio,Bay Area,Series B,No,No,0
+Nina Lee,Postdoctoral Fellow,PrecisionBio,Paris,Series A,Yes,No,0
+Michael Smith,Research Scientist,CellMatrix,Bay Area,Series B,No,No,0
+Olivia Chen,Scientist II,OncoGenix,Germany,Series A,No,No,0
+Priya Brown,Research Fellow,OncoGenix,Texas,Grant,No,No,0
+Nina Lee,Head of Preclinical Safety,LiverDx,Zurich,Public,Yes,No,1
+Wei Lee,Scientist II,OncoGenix,New Jersey,None,Yes,No,0
+Lucas Garcia,Scientist II,NeoThera,Bay Area,None,No,Yes,0
+Chen Desai,Research Scientist,NextWave Bio,Basel,Grant,No,No,0
+Olivia Smith,Junior Scientist,BioTechX,India,Grant,No,Yes,0
+Wei Smith,Research Associate,NextWave Bio,Basel,Series B,Yes,No,0
+John Iyer,Research Scientist,DrugCore,Texas,Grant,Yes,Yes,1
+Amit Chen,Research Scientist,LiverDx,Cambridge MA,Series C,No,Yes,0
+Ravi Nguyen,VP Drug Safety,BioTechX,UK Golden Triangle,Grant,No,No,1
+Sophie Muller,Principal Scientist,DrugCore,New Jersey,None,No,No,0
+Emily Desai,VP Preclinical Research,DrugCore,India,Series B,No,Yes,0
+Alex Wilson,Head of Preclinical Safety,InVitroX,New Jersey,Seed,Yes,Yes,0
+Priya Patel,Research Associate,NextWave Bio,New Jersey,Series B,Yes,No,0
+Lucas Patel,Senior Scientist,NeoThera,Zurich,Series A,Yes,Yes,1
+John Iyer,Director Safety Assessment,HepatoTech,Basel,Series B,No,No,1
+Laura Johnson,Postdoctoral Fellow,NextWave Bio,India,Seed,No,Yes,0
+Emily Wilson,VP Drug Safety,InVitroX,Texas,Grant,No,No,1
+Arjun Wilson,VP Drug Safety,OncoGenix,UK Golden Triangle,None,No,No,0
+Wei Patel,Research Scientist,InVitroX,New Jersey,Series B,Yes,No,1
+Wei Mehta,Research Associate,PharmaNova,India,Series C,Yes,No,0
+Ravi Chen,Principal Scientist,LiverDx,Zurich,Public,No,Yes,1
+Amit Chen,Principal Scientist,NeoThera,Zurich,Seed,No,Yes,1
+Sarah Desai,Director Safety Assessment,CellMatrix,UK Golden Triangle,None,No,Yes,0
+Priya Nguyen,Scientist II,CellMatrix,Basel,Series C,Yes,Yes,1
+Daniel Desai,Research Scientist,LiverDx,Germany,Seed,Yes,Yes,1
+Sarah Nguyen,Scientist II,InVitroX,Paris,Series C,Yes,Yes,1
+Chen Muller,Postdoctoral Fellow,OncoGenix,Zurich,Seed,No,No,0
+Alex Patel,Research Associate,InVitroX,Boston,Grant,Yes,No,1
+John Garcia,Junior Scientist,PharmaNova,Zurich,None,Yes,Yes,0
+Lucas Nguyen,Head of Preclinical Safety,NextWave Bio,Texas,Series C,Yes,Yes,1
+Alex Lee,Head of Toxicology,BioTechX,India,Series A,Yes,No,1
+John Garcia,Research Fellow,NeoThera,Germany,Series B,Yes,Yes,0
+Wei Jain,Scientist II,NeoThera,Zurich,Public,Yes,No,1
+Ananya Kumar,VP Preclinical Research,DrugCore,New Jersey,Series A,No,No,0
+Arjun Singh,Research Scientist,LiverDx,Cambridge MA,Series A,No,Yes,1
+Daniel Patel,Junior Scientist,PharmaNova,Paris,Seed,No,No,0
+Olivia Johnson,Junior Scientist,BioSphere,New Jersey,Seed,Yes,No,1
+Alex Singh,Postdoctoral Fellow,DrugCore,Zurich,Series B,Yes,No,1
+Priya Wilson,VP Preclinical Research,NeoThera,Cambridge MA,Grant,No,Yes,1
+Daniel Muller,Head of Toxicology,PrecisionBio,Basel,Public,No,Yes,0
+Lucas Lee,Research Scientist,NeoThera,Zurich,None,Yes,Yes,1
+Sophie Singh,VP Drug Safety,CellMatrix,Cambridge MA,None,No,Yes,1
+Emily Wilson,VP Drug Safety,PrecisionBio,India,Seed,Yes,Yes,1
+Lucas Singh,Research Scientist,DrugCore,Boston,Series A,Yes,Yes,1
+Sarah Jain,Director Safety Assessment,InVitroX,Bay Area,None,No,No,1
+Emily Wilson,Principal Scientist,HepatoTech,New Jersey,Series C,Yes,Yes,1
+Lucas Chen,Director of Toxicology,PrecisionBio,Cambridge MA,Series B,No,Yes,1
+Nina Muller,Director of Toxicology,CellMatrix,New Jersey,Series C,No,Yes,0
+Nina Brown,Research Associate,DrugCore,San Diego,Grant,No,Yes,0
+Daniel Verma,VP Preclinical Research,CellMatrix,Cambridge MA,Grant,No,Yes,1
+Amit Muller,Research Associate,BioSphere,Basel,Grant,Yes,No,0
+Arjun Nguyen,Scientist II,OncoGenix,Paris,Series A,No,No,0
+Wei Malhotra,VP Drug Safety,PrecisionBio,Germany,None,Yes,Yes,1
+Alex Malhotra,Research Scientist,NextWave Bio,Cambridge MA,Seed,No,No,0
+Olivia Verma,Head of Preclinical Safety,CellMatrix,New Jersey,Series C,Yes,Yes,1
+Olivia Garcia,Director of Toxicology,PrecisionBio,San Diego,Grant,No,Yes,1
+Ravi Smith,Principal Scientist,BioSphere,Bay Area,Series A,Yes,Yes,1
+Priya Muller,VP Drug Safety,BioSphere,Zurich,Series B,Yes,Yes,1
+Nina Smith,Senior Scientist,NextWave Bio,Bay Area,Seed,No,Yes,1
+Wei Garcia,Research Associate,DrugCore,Paris,Grant,Yes,No,0
+Michael Muller,VP Preclinical Research,LiverDx,New Jersey,Public,Yes,Yes,1
+Olivia Smith,Principal Scientist,InVitroX,Bay Area,Seed,No,No,1
+Nina Malhotra,Principal Scientist,DrugCore,Germany,Series C,No,Yes,1
+Laura Malhotra,Senior Scientist,LiverDx,Cambridge MA,Seed,Yes,Yes,1
+John Iyer,Scientist II,DrugCore,New Jersey,Series C,Yes,Yes,1
+Emily Desai,Research Scientist,OncoGenix,Texas,Public,No,Yes,1
+Amit Nguyen,Head of Preclinical Safety,OncoGenix,Basel,Public,No,No,1
+Chen Brown,Research Fellow,PharmaNova,Germany,Public,No,No,0
+Wei Jain,Head of Preclinical Safety,BioSphere,Texas,Series C,Yes,Yes,1
+Kevin Desai,Senior Scientist,BioTechX,Zurich,Series C,No,No,0
+Sarah Lee,Principal Scientist,BioTechX,Texas,Series A,No,No,0
+Olivia Mehta,Director of Toxicology,BioSphere,Germany,Series A,No,Yes,1
+Ananya Jain,Principal Scientist,CellMatrix,India,Seed,Yes,Yes,0
+Maria Smith,Head of Toxicology,OncoGenix,New Jersey,None,Yes,Yes,1
+John Singh,Postdoctoral Fellow,NeoThera,Paris,Series B,No,Yes,0
+Ravi Kumar,Principal Scientist,DrugCore,India,Series C,No,Yes,0
+Ravi Muller,Scientist II,NextWave Bio,Paris,Public,Yes,Yes,1
+Michael Nguyen,Senior Scientist,HepatoTech,San Diego,Public,Yes,No,0
+Nina Patel,Postdoctoral Fellow,BioTechX,Cambridge MA,Series B,No,No,0
+Arjun Chen,Research Scientist,BioSphere,Bay Area,Seed,Yes,Yes,1
+Ravi Mehta,Postdoctoral Fellow,NextWave Bio,Paris,Series C,Yes,Yes,1
+Ravi Smith,Director Safety Assessment,BioTechX,Basel,None,No,Yes,1
+Nina Smith,Principal Scientist,DrugCore,Zurich,Grant,No,Yes,0
+Nina Mehta,Director of Toxicology,HepatoTech,Bay Area,Series A,No,Yes,1
+Amit Malhotra,Principal Scientist,NextWave Bio,Bay Area,None,Yes,No,0
+Wei Chen,Principal Scientist,PharmaNova,Cambridge MA,Series B,No,No,0
+John Garcia,Director of Toxicology,HepatoTech,Paris,Public,Yes,Yes,1
+Amit Lee,Head of Toxicology,NeoThera,India,None,No,No,1
+Sarah Nguyen,Principal Scientist,DrugCore,Cambridge MA,Series C,No,No,0
+Kevin Singh,VP Preclinical Research,OncoGenix,New Jersey,Grant,No,Yes,1
+Ravi Sharma,Research Fellow,LiverDx,Cambridge MA,None,Yes,No,0
+Laura Iyer,Head of Preclinical Safety,DrugCore,New Jersey,Series A,No,Yes,1
+Laura Kumar,Senior Scientist,InVitroX,Basel,Grant,No,Yes,0
+Ravi Lee,Research Associate,BioSphere,New Jersey,Public,No,No,0
+Lucas Malhotra,Principal Scientist,BioTechX,UK Golden Triangle,Series A,No,Yes,1
+Chen Mehta,Principal Scientist,InVitroX,India,None,Yes,Yes,1
+Priya Sharma,Postdoctoral Fellow,CellMatrix,New Jersey,Series B,No,No,1
+Maria Mehta,Director of Toxicology,BioTechX,Texas,Grant,No,Yes,1
+Priya Garcia,Research Associate,BioSphere,India,Series C,No,No,0
+Emily Patel,Director of Toxicology,InVitroX,Zurich,Public,Yes,No,1
+Daniel Kumar,Research Scientist,LiverDx,San Diego,Series B,Yes,No,1
+Ananya Verma,VP Preclinical Research,PharmaNova,Texas,Series B,Yes,No,0
+Laura Jain,Postdoctoral Fellow,HepatoTech,Zurich,Grant,No,Yes,0
+Alex Garcia,Research Scientist,OncoGenix,Boston,Public,No,No,1
+Amit Singh,Junior Scientist,BioTechX,Paris,Series C,No,No,0
+Ananya Johnson,Scientist II,BioSphere,UK Golden Triangle,Grant,No,Yes,1
+Wei Kumar,Head of Preclinical Safety,LiverDx,Cambridge MA,Grant,No,No,0
+John Garcia,Research Scientist,HepatoTech,UK Golden Triangle,Grant,Yes,Yes,1
+Sarah Kumar,Research Fellow,NeoThera,Bay Area,None,No,No,0
+Priya Desai,Junior Scientist,CellMatrix,Basel,Series B,Yes,Yes,1
+Laura Malhotra,Research Scientist,BioTechX,Basel,Series A,Yes,No,1
+Maria Patel,Postdoctoral Fellow,NextWave Bio,UK Golden Triangle,None,Yes,Yes,1
+Alex Garcia,Head of Preclinical Safety,PharmaNova,Texas,Public,No,Yes,1
+John Chen,Head of Preclinical Safety,DrugCore,San Diego,Series A,No,No,1
+Ravi Chen,Senior Scientist,NextWave Bio,Texas,Series C,No,Yes,0
+Wei Patel,Junior Scientist,OncoGenix,Germany,Seed,No,Yes,0
+Michael Brown,Research Scientist,HepatoTech,UK Golden Triangle,Public,No,Yes,1
+Chen Wilson,Principal Scientist,InVitroX,Texas,Grant,No,Yes,1
+Maria Garcia,VP Drug Safety,NextWave Bio,India,Public,Yes,No,1
+Kevin Jain,Research Fellow,InVitroX,San Diego,Series C,No,No,0
+Daniel Patel,Principal Scientist,PrecisionBio,India,Grant,Yes,No,1
+Alex Patel,Principal Scientist,NeoThera,Germany,Series A,Yes,Yes,0
+Sarah Jain,Research Fellow,CellMatrix,Zurich,Seed,No,Yes,0
+Olivia Chen,Senior Scientist,PrecisionBio,India,Series C,No,No,0
+Maria Nguyen,Director Safety Assessment,BioTechX,San Diego,Series A,Yes,Yes,1
+Nina Patel,Research Associate,BioTechX,Bay Area,Series C,No,No,0
+Ravi Mehta,Principal Scientist,BioSphere,Paris,Seed,No,Yes,0
+Arjun Nguyen,Senior Scientist,NextWave Bio,San Diego,Series C,Yes,Yes,1
+Olivia Brown,Head of Toxicology,DrugCore,UK Golden Triangle,Grant,No,Yes,1
+Olivia Verma,Scientist II,LiverDx,Boston,None,Yes,No,1
+Chen Johnson,VP Drug Safety,CellMatrix,Zurich,Grant,Yes,No,0
+Nina Muller,VP Drug Safety,BioTechX,UK Golden Triangle,Series B,No,No,0
+Ananya Verma,VP Preclinical Research,PrecisionBio,Zurich,Series C,No,No,1
+Sophie Smith,Principal Scientist,PrecisionBio,Germany,Public,No,Yes,0
+Amit Singh,Principal Scientist,HepatoTech,Cambridge MA,Series A,No,Yes,1
+Ravi Singh,Head of Preclinical Safety,LiverDx,Germany,Series B,No,No,0
+Emily Patel,Junior Scientist,PharmaNova,San Diego,None,Yes,No,0
+Daniel Lee,Head of Preclinical Safety,HepatoTech,Basel,Grant,No,No,1
+Amit Wilson,Director Safety Assessment,PharmaNova,UK Golden Triangle,Seed,Yes,Yes,1
+Ravi Nguyen,Research Fellow,PharmaNova,UK Golden Triangle,Series A,Yes,Yes,1
+Sophie Brown,Research Fellow,CellMatrix,New Jersey,None,Yes,No,0
+Daniel Jain,Research Scientist,BioTechX,Bay Area,Public,Yes,Yes,1
+Olivia Garcia,Junior Scientist,InVitroX,Boston,Series C,No,Yes,1
+Sarah Nguyen,Research Fellow,HepatoTech,Cambridge MA,None,No,No,0
+Lucas Johnson,Senior Scientist,PharmaNova,Texas,Grant,No,No,0
+Ravi Wilson,Head of Preclinical Safety,NeoThera,Paris,Seed,Yes,Yes,0
+Sophie Desai,Head of Toxicology,DrugCore,India,None,No,Yes,1
+Olivia Iyer,VP Drug Safety,DrugCore,Cambridge MA,Seed,Yes,No,1
+Priya Jain,Principal Scientist,PharmaNova,UK Golden Triangle,Grant,No,No,0
+Lucas Nguyen,Postdoctoral Fellow,BioTechX,Bay Area,Series C,No,No,0
+Nina Garcia,Head of Preclinical Safety,BioTechX,Zurich,None,No,Yes,1
+Laura Rossi,Scientist II,PrecisionBio,Zurich,Series A,No,No,0
+Daniel Wilson,Principal Scientist,LiverDx,Paris,None,Yes,No,1
+Maria Mehta,Director Safety Assessment,BioTechX,India,Seed,Yes,Yes,1
+Maria Jain,Junior Scientist,BioTechX,Bay Area,Grant,No,No,0
+Kevin Chen,Head of Preclinical Safety,HepatoTech,San Diego,Series B,Yes,Yes,0
+Chen Malhotra,Research Fellow,PrecisionBio,Bay Area,Series A,No,Yes,0
+Daniel Kumar,Research Fellow,HepatoTech,Boston,Series C,No,No,0
+Sarah Chen,Principal Scientist,HepatoTech,Paris,Seed,No,No,0
+John Brown,Senior Scientist,LiverDx,Boston,Seed,No,No,0
+Daniel Wilson,Head of Toxicology,DrugCore,San Diego,Series C,No,No,0
+Olivia Smith,Principal Scientist,BioTechX,India,None,Yes,Yes,1
+Priya Nguyen,Postdoctoral Fellow,PharmaNova,San Diego,Grant,No,Yes,0
+Laura Chen,Postdoctoral Fellow,OncoGenix,India,Series C,No,No,0
+Nina Johnson,Junior Scientist,BioSphere,Boston,Seed,No,No,0
+Olivia Jain,Scientist II,NeoThera,San Diego,Public,Yes,No,1
+Kevin Iyer,Principal Scientist,HepatoTech,Bay Area,None,No,No,0
+Alex Brown,Research Associate,NextWave Bio,San Diego,Public,Yes,Yes,0
+Nina Mehta,Principal Scientist,HepatoTech,Germany,None,No,Yes,1
+Lucas Kumar,Director of Toxicology,PrecisionBio,Basel,Seed,No,Yes,1
+John Chen,Research Scientist,CellMatrix,New Jersey,Public,Yes,No,0
+Chen Singh,Research Fellow,NextWave Bio,Bay Area,Seed,No,No,1
+Olivia Brown,Director of Toxicology,PrecisionBio,Cambridge MA,Series C,Yes,No,1
+Amit Patel,Director Safety Assessment,InVitroX,Basel,Public,Yes,Yes,1
+Amit Garcia,Senior Scientist,NeoThera,Zurich,Seed,No,Yes,0
+Ravi Patel,Postdoctoral Fellow,HepatoTech,UK Golden Triangle,Public,Yes,Yes,1
+Chen Mehta,Scientist II,NeoThera,Bay Area,None,No,Yes,1
+Amit Jain,Research Fellow,InVitroX,Bay Area,Series B,No,Yes,1
+Alex Malhotra,VP Preclinical Research,BioTechX,Germany,Series A,Yes,Yes,1
+Wei Verma,Junior Scientist,PharmaNova,India,Series A,Yes,Yes,0
+Arjun Smith,VP Preclinical Research,NextWave Bio,India,None,No,Yes,1
+Lucas Smith,Head of Toxicology,HepatoTech,Cambridge MA,Public,No,Yes,1
+Michael Mehta,Research Fellow,BioSphere,New Jersey,Series B,No,No,1
+Sarah Sharma,Director of Toxicology,BioTechX,Paris,Series B,No,Yes,1
+Maria Kumar,Director of Toxicology,BioSphere,Zurich,None,No,No,0
+Wei Patel,VP Drug Safety,PharmaNova,Bay Area,Public,No,Yes,1
+Priya Patel,Postdoctoral Fellow,BioTechX,Bay Area,None,No,No,0
+Ravi Mehta,Principal Scientist,CellMatrix,Bay Area,Public,No,Yes,1
+Chen Wilson,Director Safety Assessment,NextWave Bio,Bay Area,Series C,No,No,0
+Olivia Nguyen,VP Preclinical Research,LiverDx,Paris,Seed,Yes,Yes,1
+John Nguyen,Research Scientist,PrecisionBio,Cambridge MA,Grant,Yes,No,0
+Maria Jain,Research Fellow,BioSphere,Germany,Series C,No,Yes,1
+Priya Wilson,VP Preclinical Research,NextWave Bio,Zurich,Grant,No,No,0
+Alex Malhotra,VP Drug Safety,BioTechX,Boston,None,Yes,No,1
+Ravi Nguyen,Principal Scientist,CellMatrix,Basel,Public,No,No,0
+Sarah Kumar,VP Drug Safety,PrecisionBio,Texas,Series B,Yes,Yes,1
+Chen Sharma,Research Fellow,PharmaNova,New Jersey,Public,Yes,Yes,1
+Laura Iyer,Senior Scientist,InVitroX,Basel,Seed,No,No,0
+Wei Singh,Research Scientist,InVitroX,Germany,Series C,No,No,0
+Amit Singh,Scientist II,CellMatrix,Paris,Series A,Yes,No,0
+Emily Nguyen,Postdoctoral Fellow,OncoGenix,Zurich,Series C,No,Yes,0
+Sophie Chen,Research Scientist,PrecisionBio,Basel,Grant,Yes,Yes,1
+Olivia Smith,Senior Scientist,PrecisionBio,Texas,Series A,No,No,0
+Arjun Jain,Principal Scientist,PrecisionBio,India,Series A,No,Yes,0
+Sophie Malhotra,Research Associate,LiverDx,San Diego,Series B,No,Yes,0
+Daniel Verma,Research Scientist,CellMatrix,UK Golden Triangle,Grant,No,No,1
+Laura Desai,Principal Scientist,CellMatrix,Zurich,Grant,No,No,1
+John Brown,Principal Scientist,InVitroX,India,Grant,No,Yes,1
+Olivia Wilson,Scientist II,NextWave Bio,Zurich,Seed,No,No,0
+Amit Verma,Postdoctoral Fellow,OncoGenix,Boston,Public,No,No,0
+Daniel Johnson,Principal Scientist,BioTechX,Zurich,Seed,Yes,Yes,1
+Lucas Desai,Research Associate,NeoThera,Zurich,Series A,No,No,0
+Ananya Verma,Research Scientist,DrugCore,New Jersey,Seed,No,Yes,1
+Lucas Muller,Postdoctoral Fellow,NeoThera,Paris,Series A,Yes,Yes,0
+Michael Lee,Scientist II,PrecisionBio,Bay Area,Grant,No,Yes,0
+Ananya Wilson,Junior Scientist,HepatoTech,India,Series B,No,Yes,1
+John Patel,Head of Preclinical Safety,OncoGenix,San Diego,Series C,Yes,Yes,1
+Nina Iyer,Scientist II,NeoThera,Bay Area,Grant,Yes,Yes,1
+Michael Singh,Principal Scientist,CellMatrix,San Diego,Grant,Yes,Yes,1
+Amit Smith,Head of Toxicology,NextWave Bio,San Diego,Grant,No,No,1
+Priya Verma,Principal Scientist,HepatoTech,India,None,No,Yes,0
+Maria Muller,Senior Scientist,PrecisionBio,Boston,Seed,No,No,0
+Alex Desai,VP Preclinical Research,BioTechX,Paris,Grant,Yes,Yes,1
+Priya Chen,VP Preclinical Research,InVitroX,Zurich,Series B,No,Yes,1
+Wei Singh,Research Fellow,BioTechX,Cambridge MA,Series A,No,Yes,0
+Daniel Wilson,Head of Preclinical Safety,DrugCore,Texas,Grant,Yes,No,1
+Lucas Kumar,Research Scientist,BioSphere,Germany,Public,No,Yes,1
+Laura Malhotra,Director of Toxicology,PharmaNova,UK Golden Triangle,Grant,Yes,No,1
+Alex Garcia,Research Fellow,OncoGenix,Zurich,Seed,No,No,0
+Kevin Sharma,Scientist II,InVitroX,India,Series B,Yes,No,0
+Ravi Lee,Director of Toxicology,NeoThera,Zurich,Grant,Yes,Yes,1
+Emily Garcia,Scientist II,LiverDx,UK Golden Triangle,None,No,Yes,1
+Alex Muller,Head of Preclinical Safety,NextWave Bio,India,Grant,No,No,1
+Nina Mehta,VP Preclinical Research,OncoGenix,Paris,Series A,Yes,Yes,1
+Wei Singh,Senior Scientist,LiverDx,Paris,Series A,No,Yes,1
+Arjun Brown,Head of Toxicology,BioTechX,San Diego,Grant,Yes,Yes,1
+John Singh,Head of Preclinical Safety,PrecisionBio,Texas,None,Yes,No,1
+Daniel Johnson,Scientist II,InVitroX,Basel,Series A,Yes,Yes,1
+Amit Jain,VP Preclinical Research,LiverDx,New Jersey,Series A,No,No,1
+Alex Nguyen,Research Associate,NextWave Bio,Bay Area,Grant,Yes,No,0
+Wei Iyer,Principal Scientist,InVitroX,Cambridge MA,Grant,No,Yes,0
+Emily Iyer,Senior Scientist,OncoGenix,Texas,Seed,No,No,0
+Chen Mehta,Head of Toxicology,BioTechX,Basel,None,No,Yes,0
+Maria Mehta,Research Associate,DrugCore,Texas,Series C,Yes,Yes,1
+Maria Rossi,Junior Scientist,BioSphere,UK Golden Triangle,None,Yes,No,1
+Ravi Iyer,Principal Scientist,HepatoTech,New Jersey,Public,Yes,Yes,1
+Chen Malhotra,Research Associate,BioTechX,India,Series C,No,Yes,0
+John Brown,Research Fellow,OncoGenix,San Diego,Series A,Yes,Yes,1
+Chen Nguyen,Senior Scientist,PrecisionBio,Basel,Public,No,No,0
+John Iyer,Research Scientist,BioTechX,Germany,Series A,Yes,Yes,1
+Olivia Sharma,Head of Preclinical Safety,BioSphere,Zurich,Series B,Yes,Yes,1
+Chen Brown,Scientist II,NeoThera,New Jersey,Series B,No,No,0
+Nina Muller,Principal Scientist,LiverDx,Germany,Grant,Yes,No,0
+Maria Wilson,Director Safety Assessment,OncoGenix,Germany,Series A,Yes,Yes,1
+Maria Smith,Director Safety Assessment,PharmaNova,Texas,Grant,Yes,No,0
+Arjun Mehta,Senior Scientist,BioTechX,Zurich,Seed,No,No,0
+Olivia Jain,Principal Scientist,PharmaNova,New Jersey,Public,No,Yes,0
+Alex Wilson,Director Safety Assessment,HepatoTech,Basel,Seed,Yes,Yes,1
+Sophie Chen,VP Preclinical Research,BioSphere,San Diego,Grant,Yes,Yes,1
+Alex Wilson,Senior Scientist,LiverDx,San Diego,None,Yes,Yes,1
+Emily Mehta,Research Scientist,InVitroX,India,Public,No,No,0
+Priya Garcia,Scientist II,PrecisionBio,Zurich,Seed,No,No,0
+Lucas Patel,Junior Scientist,OncoGenix,New Jersey,Public,No,No,0
+Arjun Kumar,Junior Scientist,PharmaNova,UK Golden Triangle,Seed,Yes,No,0
+Lucas Iyer,Director of Toxicology,HepatoTech,Zurich,None,Yes,No,1
+Amit Chen,Junior Scientist,NextWave Bio,India,Seed,Yes,No,0
+Emily Patel,Director of Toxicology,CellMatrix,Basel,Grant,Yes,Yes,1
+Sophie Verma,Principal Scientist,LiverDx,Basel,Series C,No,Yes,1
+Olivia Mehta,Senior Scientist,CellMatrix,UK Golden Triangle,Grant,Yes,No,0
+Arjun Iyer,Head of Preclinical Safety,PharmaNova,India,Public,Yes,Yes,1
+Alex Jain,VP Drug Safety,HepatoTech,Zurich,Series A,No,No,1
+Wei Muller,Research Scientist,LiverDx,Boston,Seed,Yes,Yes,0
+Sarah Singh,Scientist II,DrugCore,San Diego,None,No,Yes,1
+Nina Kumar,Senior Scientist,InVitroX,Bay Area,Series C,Yes,Yes,0
+Michael Nguyen,Scientist II,BioSphere,Basel,Grant,Yes,No,1
+Lucas Mehta,Head of Preclinical Safety,OncoGenix,Cambridge MA,Series B,Yes,No,0
+Alex Patel,Director of Toxicology,PrecisionBio,San Diego,None,Yes,Yes,1
+Maria Rossi,Research Scientist,DrugCore,Basel,Grant,No,No,0
+Ananya Iyer,Research Associate,CellMatrix,New Jersey,Seed,Yes,No,1
+Amit Sharma,Research Associate,NextWave Bio,Basel,Series A,No,No,0
+Daniel Garcia,Senior Scientist,HepatoTech,Texas,Grant,No,Yes,1
+Kevin Mehta,Postdoctoral Fellow,DrugCore,UK Golden Triangle,Public,No,No,0
+Daniel Garcia,Principal Scientist,InVitroX,New Jersey,None,Yes,Yes,0
+Emily Wilson,Research Associate,PrecisionBio,Bay Area,None,Yes,No,1
+Ananya Verma,Postdoctoral Fellow,PharmaNova,Zurich,Series C,Yes,No,0
+Nina Rossi,Head of Preclinical Safety,CellMatrix,San Diego,Public,No,Yes,0
+Lucas Chen,Scientist II,LiverDx,Germany,Public,Yes,No,1
+Chen Muller,Principal Scientist,PharmaNova,New Jersey,Series C,No,No,0
+Nina Wilson,Research Scientist,NextWave Bio,Germany,Series B,No,No,0
+Laura Rossi,Senior Scientist,LiverDx,Paris,Series C,Yes,Yes,1
+Wei Wilson,Research Scientist,OncoGenix,Bay Area,Series C,No,No,0
+Ravi Chen,Research Associate,OncoGenix,New Jersey,None,Yes,No,0
+Sophie Iyer,Director of Toxicology,PharmaNova,Cambridge MA,Public,No,Yes,0
+Laura Muller,Head of Preclinical Safety,NextWave Bio,Bay Area,Public,Yes,Yes,1
+Chen Muller,Head of Preclinical Safety,InVitroX,UK Golden Triangle,None,Yes,No,1
+Wei Jain,Principal Scientist,DrugCore,India,None,No,No,0
+Wei Lee,Scientist II,CellMatrix,New Jersey,Public,No,No,0
+Kevin Lee,VP Drug Safety,PrecisionBio,India,Grant,No,No,1
+Laura Malhotra,Director Safety Assessment,NeoThera,Boston,Public,Yes,No,0
+Sophie Verma,Principal Scientist,NeoThera,UK Golden Triangle,Grant,Yes,Yes,1
+Daniel Lee,VP Preclinical Research,NextWave Bio,Zurich,Seed,No,Yes,1
+Priya Muller,Scientist II,LiverDx,Texas,Seed,Yes,Yes,1
+Alex Sharma,Head of Toxicology,OncoGenix,Cambridge MA,Series C,Yes,Yes,1
+Amit Nguyen,Head of Preclinical Safety,NeoThera,San Diego,None,Yes,Yes,1
+Ravi Johnson,Research Scientist,BioTechX,UK Golden Triangle,Public,No,Yes,0
+Sophie Sharma,Junior Scientist,PharmaNova,Zurich,Series B,Yes,No,0
+Priya Iyer,Director Safety Assessment,NextWave Bio,Basel,Series A,Yes,No,1
+Alex Iyer,Scientist II,PharmaNova,UK Golden Triangle,Series B,No,Yes,0
+Priya Garcia,Scientist II,NextWave Bio,New Jersey,Series A,No,Yes,1
+Amit Patel,Head of Preclinical Safety,LiverDx,Zurich,Grant,Yes,No,1
+Lucas Singh,Principal Scientist,NextWave Bio,Boston,Series A,Yes,Yes,1
+Sarah Singh,VP Preclinical Research,InVitroX,Paris,Grant,No,Yes,1
+John Rossi,Research Fellow,BioTechX,Texas,Series A,No,Yes,0
+Kevin Singh,Scientist II,BioSphere,Texas,Public,Yes,Yes,0
+Wei Lee,Head of Toxicology,HepatoTech,India,Grant,Yes,No,0
+Amit Malhotra,Senior Scientist,CellMatrix,Germany,Grant,No,Yes,0
+Chen Desai,VP Preclinical Research,OncoGenix,Germany,Grant,No,Yes,1
+Ananya Johnson,Director Safety Assessment,OncoGenix,Boston,Series A,Yes,Yes,1
+Chen Iyer,Director Safety Assessment,LiverDx,Zurich,Series A,Yes,No,1
+Michael Nguyen,Senior Scientist,PharmaNova,Texas,Grant,No,Yes,1
+Kevin Patel,Junior Scientist,LiverDx,UK Golden Triangle,None,No,No,0
+Priya Smith,Senior Scientist,BioSphere,Basel,Series A,No,No,0
+Emily Desai,Principal Scientist,BioSphere,India,None,Yes,Yes,1
+Arjun Smith,Senior Scientist,OncoGenix,Bay Area,Grant,No,No,0
+Kevin Singh,Scientist II,InVitroX,San Diego,Grant,No,No,0
+Sarah Jain,Research Fellow,InVitroX,Basel,Public,No,Yes,0
+Ananya Lee,Scientist II,LiverDx,Boston,Public,Yes,Yes,1
+Daniel Desai,Scientist II,InVitroX,India,Series B,Yes,Yes,1
+Kevin Jain,Principal Scientist,NeoThera,Basel,Public,Yes,Yes,1
+Ravi Singh,VP Drug Safety,PrecisionBio,Bay Area,Public,Yes,Yes,1
+Sophie Kumar,Senior Scientist,BioTechX,San Diego,Series C,Yes,No,0
+Lucas Sharma,Director Safety Assessment,NextWave Bio,Paris,Seed,Yes,No,1
+Maria Garcia,Scientist II,OncoGenix,Boston,Series C,No,Yes,0
+Sarah Wilson,Research Scientist,HepatoTech,New Jersey,Seed,No,No,0
+Daniel Kumar,VP Drug Safety,DrugCore,India,Grant,No,Yes,1
+Olivia Chen,Principal Scientist,InVitroX,Germany,Public,No,No,0
+Olivia Kumar,Research Associate,PharmaNova,Paris,Series C,No,Yes,0
+Laura Brown,Scientist II,CellMatrix,Germany,Series C,Yes,Yes,1
+Michael Mehta,Research Fellow,OncoGenix,Zurich,Public,Yes,No,0
+Laura Sharma,Junior Scientist,CellMatrix,Zurich,Series B,No,No,0
+Michael Chen,Postdoctoral Fellow,InVitroX,India,Series A,No,No,0
+Sophie Jain,Research Fellow,NextWave Bio,India,Series B,No,No,0
+Ananya Muller,Head of Preclinical Safety,NextWave Bio,Boston,Series B,No,Yes,1
+Priya Sharma,VP Preclinical Research,HepatoTech,Paris,Seed,No,Yes,1
+Lucas Desai,Research Scientist,PharmaNova,Bay Area,None,Yes,Yes,0
+Maria Lee,Director Safety Assessment,CellMatrix,Texas,None,Yes,Yes,1
+Sarah Iyer,Principal Scientist,HepatoTech,Boston,None,Yes,Yes,1
+Daniel Garcia,Research Scientist,OncoGenix,San Diego,Seed,No,No,0
+Sarah Wilson,Research Associate,NeoThera,Germany,Public,Yes,Yes,1
+John Jain,VP Drug Safety,InVitroX,Paris,Series C,No,Yes,0
+Arjun Johnson,Research Associate,NextWave Bio,Germany,None,No,No,0
+Nina Johnson,Postdoctoral Fellow,BioSphere,Boston,Grant,No,Yes,1
+Daniel Johnson,Research Fellow,NeoThera,Cambridge MA,Series C,No,No,0
+Lucas Garcia,Director of Toxicology,LiverDx,Basel,Grant,No,Yes,1
+Lucas Nguyen,Director of Toxicology,BioSphere,Paris,None,No,Yes,1
+Arjun Sharma,Research Scientist,HepatoTech,New Jersey,Series B,Yes,Yes,1
+Wei Malhotra,VP Preclinical Research,PrecisionBio,Zurich,Seed,Yes,Yes,0
+Sophie Singh,Director Safety Assessment,DrugCore,Germany,Public,No,Yes,0
+Sarah Iyer,Junior Scientist,InVitroX,New Jersey,Public,No,No,0
+Michael Lee,Junior Scientist,PrecisionBio,New Jersey,Grant,No,No,0
+Maria Johnson,Postdoctoral Fellow,PrecisionBio,Paris,Public,Yes,No,0
+John Verma,Senior Scientist,DrugCore,San Diego,Grant,No,Yes,1
+Ravi Rossi,Principal Scientist,CellMatrix,Zurich,None,No,No,1
+Kevin Kumar,Principal Scientist,InVitroX,Zurich,Series A,Yes,No,0
+Nina Jain,Principal Scientist,NextWave Bio,Bay Area,Public,Yes,Yes,1
+Wei Lee,Head of Preclinical Safety,NextWave Bio,Bay Area,None,Yes,Yes,1
+Wei Nguyen,Head of Preclinical Safety,PrecisionBio,India,Series A,No,Yes,0
+Wei Kumar,Research Fellow,LiverDx,Germany,Grant,No,No,0
+Ananya Brown,Head of Toxicology,OncoGenix,Boston,None,Yes,No,1
+Laura Singh,Senior Scientist,PharmaNova,Boston,Series A,No,No,1
+Lucas Jain,Head of Preclinical Safety,InVitroX,Bay Area,Series C,No,Yes,1
+Sophie Kumar,Postdoctoral Fellow,DrugCore,India,Series A,No,Yes,0
+Arjun Iyer,Director Safety Assessment,NeoThera,Zurich,None,No,Yes,1
+Ravi Nguyen,Director of Toxicology,BioSphere,Zurich,None,No,Yes,1
+Lucas Mehta,Scientist II,OncoGenix,Germany,Seed,Yes,Yes,1
+Laura Chen,Research Scientist,BioTechX,Cambridge MA,Series B,No,Yes,1
+Arjun Wilson,VP Preclinical Research,BioTechX,San Diego,None,No,No,1
+Ravi Lee,VP Preclinical Research,HepatoTech,India,None,Yes,Yes,1
+Lucas Sharma,Senior Scientist,OncoGenix,Basel,Series C,Yes,No,1
+John Nguyen,VP Drug Safety,OncoGenix,Paris,Public,No,No,0
+Maria Lee,Scientist II,LiverDx,Zurich,Seed,Yes,No,1
+Kevin Kumar,Senior Scientist,OncoGenix,UK Golden Triangle,None,Yes,No,1
+Lucas Verma,Postdoctoral Fellow,OncoGenix,Germany,None,No,Yes,0
+Ravi Nguyen,VP Drug Safety,NeoThera,San Diego,Series C,No,Yes,1
+Ananya Chen,Scientist II,PharmaNova,Texas,Series C,Yes,Yes,1
+Maria Lee,Research Scientist,CellMatrix,Bay Area,Series B,Yes,No,0
+Ananya Muller,Junior Scientist,DrugCore,Zurich,Grant,No,Yes,0
+Ravi Singh,Junior Scientist,PrecisionBio,Boston,Series A,No,Yes,1
+Michael Singh,VP Preclinical Research,NeoThera,Basel,Series A,Yes,Yes,1
+Emily Rossi,Head of Toxicology,PharmaNova,Boston,Public,No,Yes,1
+Laura Jain,Junior Scientist,NeoThera,Bay Area,Series C,No,Yes,0
+Chen Patel,Head of Toxicology,PharmaNova,New Jersey,Grant,No,Yes,0
+Wei Malhotra,Director Safety Assessment,CellMatrix,UK Golden Triangle,None,Yes,Yes,1
+Wei Jain,Head of Preclinical Safety,OncoGenix,Cambridge MA,None,No,Yes,1
+Wei Nguyen,Research Fellow,NeoThera,Basel,Series C,No,No,1
+Nina Singh,Head of Toxicology,PrecisionBio,Texas,Series C,Yes,Yes,1
+Kevin Malhotra,Director Safety Assessment,LiverDx,Bay Area,Public,Yes,Yes,1
+Ravi Lee,Research Scientist,InVitroX,Texas,Seed,Yes,No,0
+Sophie Kumar,Research Scientist,CellMatrix,Basel,Series B,Yes,No,1
+Sarah Brown,Research Fellow,NextWave Bio,Paris,Public,No,Yes,0
+Nina Desai,VP Preclinical Research,PharmaNova,Texas,Public,Yes,Yes,1
+Sophie Singh,Director Safety Assessment,PrecisionBio,Paris,Series A,No,Yes,1
+Amit Johnson,Senior Scientist,NextWave Bio,Bay Area,Series B,No,No,1
+Nina Lee,Scientist II,LiverDx,Paris,Grant,Yes,Yes,1
+Lucas Iyer,Director Safety Assessment,DrugCore,Bay Area,Series C,No,Yes,1
+Alex Mehta,Junior Scientist,PharmaNova,UK Golden Triangle,Grant,No,Yes,0
+Sophie Verma,Research Associate,DrugCore,New Jersey,Grant,No,Yes,0
+Kevin Wilson,Principal Scientist,OncoGenix,UK Golden Triangle,Series B,Yes,No,1
+Chen Wilson,Research Associate,OncoGenix,Cambridge MA,Series A,No,Yes,1
+Lucas Brown,Director Safety Assessment,PrecisionBio,India,Seed,No,No,0
+Olivia Nguyen,Research Scientist,BioSphere,Basel,Series B,Yes,Yes,1
+Ananya Jain,Scientist II,PrecisionBio,Zurich,Grant,Yes,Yes,1
+Daniel Muller,Research Scientist,InVitroX,Cambridge MA,Series A,Yes,No,0
+Ravi Desai,Senior Scientist,LiverDx,UK Golden Triangle,None,No,No,1
+Chen Jain,Scientist II,BioSphere,San Diego,Series A,No,No,0
+Laura Jain,Scientist II,HepatoTech,Boston,Series A,No,Yes,1
+Lucas Sharma,Principal Scientist,HepatoTech,Texas,None,No,No,0
+Daniel Rossi,Head of Toxicology,HepatoTech,Boston,Seed,Yes,Yes,1
+Emily Rossi,Principal Scientist,BioSphere,Basel,None,Yes,No,0
+John Nguyen,Senior Scientist,DrugCore,New Jersey,Series A,No,Yes,1
+Kevin Patel,Director Safety Assessment,NextWave Bio,UK Golden Triangle,Series B,Yes,No,1
+Alex Garcia,Junior Scientist,DrugCore,Paris,Public,Yes,Yes,1
+Wei Verma,Research Scientist,NextWave Bio,San Diego,Grant,No,Yes,1
+Arjun Malhotra,Junior Scientist,NextWave Bio,UK Golden Triangle,Grant,No,No,1
+Sarah Jain,VP Drug Safety,NeoThera,India,Series C,No,Yes,0
+Ravi Sharma,VP Preclinical Research,DrugCore,Cambridge MA,Series C,No,No,0
+Amit Malhotra,Research Scientist,PharmaNova,Boston,None,Yes,Yes,1
+Ravi Malhotra,Research Associate,OncoGenix,New Jersey,None,Yes,No,0
+Ravi Muller,Principal Scientist,HepatoTech,New Jersey,None,Yes,Yes,0
+Sophie Verma,Scientist II,CellMatrix,Boston,Seed,Yes,No,1
+Lucas Verma,VP Drug Safety,OncoGenix,Paris,Series A,Yes,No,1
+Wei Rossi,Principal Scientist,PharmaNova,Boston,Public,Yes,No,0
+John Sharma,Head of Toxicology,BioTechX,Paris,Seed,Yes,No,1
+Chen Nguyen,Principal Scientist,DrugCore,New Jersey,Public,No,No,0
+Chen Smith,Junior Scientist,LiverDx,India,Series A,No,No,0
+Ravi Mehta,Postdoctoral Fellow,InVitroX,San Diego,Series C,No,No,0
+Ananya Verma,Director Safety Assessment,NextWave Bio,Basel,Series C,No,Yes,1
+Wei Chen,Director Safety Assessment,OncoGenix,Boston,None,No,No,0
+Alex Lee,VP Preclinical Research,PrecisionBio,India,Series B,No,Yes,0
+Ananya Verma,Research Fellow,PharmaNova,Basel,Series A,Yes,Yes,0
+Olivia Garcia,Research Fellow,PharmaNova,Boston,Seed,No,Yes,0
+Sarah Johnson,Research Scientist,BioTechX,Bay Area,Public,No,No,0
+Olivia Kumar,Scientist II,PharmaNova,Cambridge MA,Series A,No,Yes,0
+Sophie Singh,Principal Scientist,PharmaNova,Paris,Series B,Yes,No,1
+Emily Singh,Principal Scientist,PharmaNova,Cambridge MA,Seed,Yes,Yes,1
+Olivia Patel,Director Safety Assessment,OncoGenix,Cambridge MA,Series C,Yes,Yes,1
+Amit Brown,Research Fellow,PharmaNova,Zurich,Series A,No,Yes,0
+John Chen,Scientist II,OncoGenix,Paris,Seed,No,Yes,1
+Emily Nguyen,Director Safety Assessment,LiverDx,Cambridge MA,Series B,No,Yes,1
+Maria Smith,Scientist II,LiverDx,San Diego,Series A,Yes,Yes,1
+Michael Smith,Research Associate,OncoGenix,Paris,None,No,Yes,0
+Kevin Lee,Research Fellow,NeoThera,New Jersey,Series B,No,Yes,0
+Ananya Desai,Head of Toxicology,OncoGenix,Bay Area,Seed,No,Yes,0
+Olivia Jain,Research Fellow,CellMatrix,New Jersey,Series A,No,No,0
+Priya Garcia,VP Preclinical Research,BioSphere,New Jersey,Series B,No,Yes,0
+Arjun Johnson,Research Fellow,NeoThera,Germany,Series A,No,No,0
+Daniel Chen,Research Scientist,CellMatrix,Bay Area,Public,No,Yes,1
+Arjun Brown,Head of Toxicology,CellMatrix,Basel,Series B,Yes,Yes,1
+Olivia Desai,Research Associate,NeoThera,Cambridge MA,None,No,No,0
+Daniel Sharma,Research Scientist,BioSphere,New Jersey,Series B,No,No,0
+Olivia Johnson,Principal Scientist,LiverDx,Boston,Public,Yes,No,1
+Arjun Iyer,Senior Scientist,DrugCore,Texas,Public,No,Yes,1
+Arjun Chen,Junior Scientist,OncoGenix,San Diego,Series B,Yes,No,0
+Wei Jain,VP Preclinical Research,BioSphere,Germany,Series A,No,Yes,0
+Kevin Muller,Director Safety Assessment,BioSphere,Paris,Series B,No,Yes,1
+Arjun Rossi,VP Preclinical Research,BioSphere,Germany,None,Yes,Yes,1
+Ananya Iyer,Principal Scientist,NextWave Bio,San Diego,Series A,No,Yes,0
+Emily Desai,Junior Scientist,BioSphere,Cambridge MA,Public,No,Yes,0
+Chen Jain,Principal Scientist,BioSphere,Basel,Series C,Yes,Yes,1
+Ananya Kumar,Research Associate,CellMatrix,San Diego,Series C,No,No,0
+Laura Muller,Senior Scientist,LiverDx,San Diego,Grant,No,Yes,1
+Emily Lee,Junior Scientist,PharmaNova,Cambridge MA,Public,Yes,Yes,1
+Amit Lee,Director of Toxicology,DrugCore,Paris,Public,Yes,Yes,1
+Laura Chen,Principal Scientist,PharmaNova,Boston,Public,Yes,Yes,1
+Nina Singh,Research Associate,PrecisionBio,Germany,Grant,No,No,0
+Emily Rossi,Research Scientist,NeoThera,Texas,Grant,Yes,No,1
+Emily Malhotra,Scientist II,OncoGenix,Zurich,Series A,Yes,Yes,0
+John Brown,Principal Scientist,NeoThera,Cambridge MA,Seed,No,No,0
+Alex Patel,VP Drug Safety,NextWave Bio,San Diego,Public,Yes,Yes,1
+Priya Sharma,Research Associate,DrugCore,Texas,Grant,No,No,0
+Maria Singh,Research Fellow,NextWave Bio,Zurich,Series B,Yes,No,0
+John Jain,VP Drug Safety,BioSphere,Texas,Seed,No,No,0
+Laura Sharma,Director of Toxicology,DrugCore,Germany,Series A,Yes,Yes,1
+Olivia Iyer,Research Fellow,NeoThera,UK Golden Triangle,Series C,Yes,No,0
+Maria Verma,Director of Toxicology,NeoThera,Texas,Public,No,No,1
+John Wilson,Head of Toxicology,CellMatrix,New Jersey,Series A,No,Yes,1
+Ravi Chen,Scientist II,BioSphere,Texas,Series C,No,No,1
+Arjun Wilson,Research Scientist,OncoGenix,Germany,Series C,Yes,No,0
+Nina Kumar,Principal Scientist,LiverDx,New Jersey,Public,No,Yes,1
+Olivia Johnson,Director Safety Assessment,NeoThera,Bay Area,Series C,Yes,Yes,1
+Olivia Lee,Postdoctoral Fellow,PrecisionBio,India,Series A,No,Yes,0
+Chen Smith,Principal Scientist,NextWave Bio,Paris,Series A,Yes,Yes,1
+Daniel Nguyen,Research Fellow,PharmaNova,Germany,None,No,Yes,1
+Priya Mehta,Research Scientist,InVitroX,Zurich,Seed,Yes,No,0
+John Mehta,Scientist II,OncoGenix,Boston,Series A,Yes,Yes,1
+Ravi Iyer,Director Safety Assessment,NeoThera,Paris,Series C,Yes,Yes,1
+Laura Rossi,Director of Toxicology,NextWave Bio,Zurich,Series B,Yes,No,1
+Maria Lee,Senior Scientist,CellMatrix,Texas,Series C,No,Yes,0
+Alex Malhotra,Principal Scientist,BioSphere,India,Series B,Yes,No,1
+Amit Nguyen,Junior Scientist,CellMatrix,UK Golden Triangle,Series A,Yes,Yes,0
+Emily Lee,Principal Scientist,BioTechX,Zurich,Grant,No,No,0
+John Chen,Research Associate,OncoGenix,Cambridge MA,None,Yes,Yes,1
+Michael Smith,Senior Scientist,BioTechX,Paris,Seed,Yes,Yes,1
+Amit Smith,Senior Scientist,PharmaNova,Germany,Series C,Yes,Yes,1
+Daniel Jain,Head of Preclinical Safety,CellMatrix,San Diego,Series C,Yes,Yes,1
+Priya Jain,Head of Toxicology,BioTechX,India,Grant,Yes,Yes,1
+Priya Chen,Head of Preclinical Safety,InVitroX,Zurich,Series B,No,No,0
+Sophie Wilson,Principal Scientist,NeoThera,India,Series A,Yes,Yes,1
+John Nguyen,Director of Toxicology,CellMatrix,Zurich,Series C,Yes,Yes,1
+Wei Malhotra,VP Preclinical Research,BioSphere,UK Golden Triangle,Series C,Yes,Yes,1
+Michael Kumar,Research Scientist,PrecisionBio,Paris,Public,Yes,No,1
+Maria Kumar,Senior Scientist,PharmaNova,Bay Area,Public,No,Yes,0
+Nina Chen,Senior Scientist,LiverDx,New Jersey,Series B,Yes,No,0
+Olivia Rossi,Director Safety Assessment,NextWave Bio,New Jersey,Series C,No,No,1
+Priya Smith,Research Scientist,HepatoTech,Texas,Grant,Yes,No,0
+Amit Brown,Principal Scientist,DrugCore,Germany,None,Yes,Yes,1
+Maria Nguyen,Principal Scientist,PrecisionBio,Basel,Grant,Yes,Yes,1
+Alex Desai,Director Safety Assessment,BioTechX,Boston,Series C,Yes,No,1
+Ananya Patel,Junior Scientist,OncoGenix,India,Series C,No,No,0
+Sophie Nguyen,Scientist II,PharmaNova,Germany,Series B,No,Yes,0
+Daniel Nguyen,Research Scientist,LiverDx,New Jersey,Seed,Yes,Yes,1
+Ananya Johnson,Scientist II,CellMatrix,San Diego,Series C,No,Yes,0
+Kevin Mehta,Junior Scientist,DrugCore,San Diego,None,No,Yes,0
+Ravi Lee,Head of Preclinical Safety,PharmaNova,San Diego,None,Yes,Yes,1
+Maria Wilson,Head of Toxicology,HepatoTech,Boston,Public,No,Yes,1
+Priya Nguyen,Senior Scientist,PharmaNova,Zurich,Public,No,Yes,0
+Lucas Lee,Scientist II,CellMatrix,New Jersey,Seed,No,Yes,1
+Michael Lee,VP Preclinical Research,HepatoTech,Boston,Seed,Yes,No,0
+Olivia Smith,Head of Toxicology,LiverDx,San Diego,Series B,No,No,1
+Ravi Lee,Head of Toxicology,InVitroX,UK Golden Triangle,Public,No,Yes,0
+Alex Brown,Scientist II,BioTechX,Paris,Public,Yes,Yes,1
+Wei Rossi,Principal Scientist,NextWave Bio,India,Series B,No,No,0
+Kevin Muller,Research Fellow,OncoGenix,Basel,None,No,No,0
+Ravi Chen,VP Preclinical Research,DrugCore,UK Golden Triangle,Seed,Yes,Yes,1
+John Chen,Research Associate,BioTechX,Basel,Grant,Yes,Yes,0
+Ananya Chen,Postdoctoral Fellow,OncoGenix,UK Golden Triangle,Grant,No,No,0
+Ananya Nguyen,VP Drug Safety,BioTechX,Boston,Series C,No,Yes,1
+Arjun Mehta,Junior Scientist,NextWave Bio,Paris,Series C,No,No,0
+Olivia Iyer,Research Fellow,PharmaNova,India,None,No,Yes,0
+Nina Singh,Scientist II,LiverDx,Zurich,Series A,Yes,Yes,1
+Daniel Muller,Principal Scientist,DrugCore,UK Golden Triangle,Series B,Yes,Yes,0
+Alex Wilson,Junior Scientist,PrecisionBio,Paris,Series C,No,Yes,0
+Laura Sharma,VP Drug Safety,NextWave Bio,Germany,Series B,No,No,0
+Sarah Rossi,VP Preclinical Research,InVitroX,New Jersey,Series A,No,No,1
+Sarah Muller,VP Preclinical Research,DrugCore,Boston,Seed,No,Yes,1
+Sarah Lee,Research Fellow,NeoThera,Bay Area,Series C,No,No,0
+Daniel Kumar,Postdoctoral Fellow,PrecisionBio,Texas,Seed,No,No,0
+Daniel Iyer,Scientist II,PharmaNova,San Diego,Seed,Yes,Yes,0
+Emily Muller,Scientist II,NextWave Bio,Bay Area,Series A,No,Yes,1
+Sarah Iyer,Head of Preclinical Safety,BioSphere,Paris,Series C,Yes,Yes,1
+John Rossi,Research Fellow,OncoGenix,Paris,Series C,No,No,0
+Sophie Verma,Scientist II,LiverDx,Basel,Series B,Yes,Yes,0
+Ravi Muller,Director of Toxicology,NeoThera,UK Golden Triangle,None,No,Yes,0
+Ravi Mehta,Principal Scientist,OncoGenix,Germany,Grant,Yes,Yes,1
+Chen Smith,VP Preclinical Research,NeoThera,Zurich,Seed,No,Yes,1
+Michael Malhotra,VP Drug Safety,NeoThera,UK Golden Triangle,Public,Yes,Yes,1
+Daniel Garcia,Principal Scientist,LiverDx,Texas,Public,No,Yes,1
+John Singh,Postdoctoral Fellow,BioSphere,New Jersey,None,No,Yes,0
+Alex Patel,Research Scientist,BioTechX,San Diego,None,No,Yes,0
+Lucas Patel,Research Fellow,BioTechX,UK Golden Triangle,Grant,No,No,0
+Alex Patel,Research Scientist,LiverDx,Bay Area,Public,No,Yes,1
+Nina Iyer,Head of Toxicology,DrugCore,Bay Area,Series C,No,Yes,1
+Daniel Mehta,VP Drug Safety,DrugCore,UK Golden Triangle,Series B,Yes,No,1
+Arjun Brown,Postdoctoral Fellow,CellMatrix,Zurich,Seed,No,No,0
+Michael Johnson,Research Associate,BioTechX,Basel,None,No,No,0
+Chen Patel,Director Safety Assessment,PrecisionBio,San Diego,None,Yes,Yes,1
+Priya Mehta,Research Fellow,PharmaNova,Basel,Series A,No,No,0
+Olivia Chen,Research Associate,LiverDx,Boston,None,No,Yes,0
+Priya Singh,Principal Scientist,BioTechX,UK Golden Triangle,Series A,Yes,Yes,1
+Nina Johnson,Senior Scientist,BioTechX,Cambridge MA,Grant,No,Yes,1
+Ananya Malhotra,Research Scientist,PrecisionBio,San Diego,Series C,Yes,Yes,1
+Ananya Kumar,Research Associate,InVitroX,Germany,Series A,No,Yes,0
+Ravi Sharma,Research Scientist,NeoThera,Bay Area,Series B,No,No,1
+Laura Nguyen,Research Scientist,DrugCore,Zurich,Seed,No,Yes,1
+Kevin Iyer,Postdoctoral Fellow,NeoThera,Texas,Grant,Yes,No,0
+Arjun Mehta,Research Scientist,LiverDx,Bay Area,Grant,No,Yes,1
+Sarah Johnson,Research Scientist,PrecisionBio,India,Grant,Yes,Yes,1
+Laura Johnson,Senior Scientist,OncoGenix,Paris,Public,Yes,No,1
+Ananya Iyer,Research Associate,PharmaNova,India,Series C,No,No,0
+Daniel Jain,Senior Scientist,PharmaNova,India,None,Yes,Yes,1
+Ananya Kumar,VP Preclinical Research,DrugCore,Zurich,Series B,No,No,1
+Daniel Singh,Head of Toxicology,OncoGenix,Basel,Seed,No,Yes,1
+Alex Sharma,VP Preclinical Research,BioTechX,New Jersey,Series C,No,Yes,0
+Lucas Nguyen,Head of Preclinical Safety,HepatoTech,Germany,Public,No,No,1
+Ravi Johnson,Postdoctoral Fellow,OncoGenix,Boston,None,No,No,0
+John Garcia,Director of Toxicology,DrugCore,Paris,Series B,No,Yes,1
+Amit Smith,Research Associate,OncoGenix,Bay Area,Seed,Yes,Yes,1
+Sarah Chen,Research Scientist,HepatoTech,Germany,Public,Yes,No,0
+Arjun Wilson,Research Fellow,PrecisionBio,Zurich,Series A,Yes,No,1
+Lucas Nguyen,Scientist II,NeoThera,Zurich,Public,Yes,Yes,1
+Arjun Nguyen,Director of Toxicology,PharmaNova,Texas,Series C,Yes,Yes,1
+Michael Nguyen,Scientist II,CellMatrix,Texas,Public,Yes,Yes,1
+Wei Johnson,Head of Preclinical Safety,HepatoTech,Zurich,None,Yes,Yes,1
+Chen Brown,Research Scientist,LiverDx,Basel,None,No,Yes,0
+Lucas Nguyen,VP Preclinical Research,PharmaNova,New Jersey,Public,Yes,Yes,1
+Kevin Rossi,Research Fellow,CellMatrix,Paris,Series B,No,No,0
+Sarah Smith,Head of Toxicology,InVitroX,Basel,Series A,Yes,Yes,1
+Daniel Johnson,Scientist II,BioSphere,India,Seed,Yes,No,0
+Priya Smith,Senior Scientist,LiverDx,Germany,Public,No,No,0
+Priya Chen,Junior Scientist,CellMatrix,Bay Area,Series A,No,Yes,0
+Kevin Singh,Research Scientist,OncoGenix,Cambridge MA,Public,No,Yes,0
+Chen Singh,Research Fellow,HepatoTech,India,Seed,No,Yes,0
+Sarah Johnson,VP Drug Safety,InVitroX,New Jersey,Seed,Yes,Yes,1
+Maria Mehta,Research Associate,BioTechX,Texas,Public,No,No,0
+Nina Verma,Director of Toxicology,OncoGenix,New Jersey,Grant,No,Yes,1
+Maria Lee,Director of Toxicology,DrugCore,New Jersey,None,Yes,Yes,1
+Daniel Iyer,Postdoctoral Fellow,LiverDx,Bay Area,Series C,No,Yes,0
+Wei Mehta,Research Scientist,NextWave Bio,New Jersey,Grant,No,No,0
+John Iyer,Postdoctoral Fellow,InVitroX,UK Golden Triangle,Grant,Yes,No,1
+Amit Sharma,Head of Toxicology,InVitroX,Germany,Grant,Yes,Yes,1
+Kevin Rossi,VP Drug Safety,NextWave Bio,India,Grant,Yes,Yes,1
+Amit Muller,Senior Scientist,CellMatrix,Basel,Series A,No,No,0
+Olivia Johnson,Research Associate,BioSphere,New Jersey,Series C,No,No,0
+Kevin Muller,Principal Scientist,PharmaNova,Bay Area,Grant,Yes,No,1
+Michael Muller,Research Scientist,PharmaNova,San Diego,Series A,Yes,Yes,1
+Olivia Nguyen,Research Scientist,NextWave Bio,New Jersey,Grant,No,No,0
+John Nguyen,Research Fellow,BioSphere,Texas,Public,No,Yes,0
+Chen Patel,VP Preclinical Research,BioSphere,Bay Area,Grant,Yes,Yes,1
+Priya Mehta,Postdoctoral Fellow,LiverDx,UK Golden Triangle,Series A,No,No,0
+Chen Sharma,Head of Preclinical Safety,OncoGenix,Bay Area,Series C,No,Yes,1
+Chen Sharma,Research Fellow,PharmaNova,India,Series C,No,Yes,1
+Nina Verma,Director of Toxicology,PrecisionBio,Zurich,Grant,Yes,Yes,1
+Wei Johnson,Research Associate,BioSphere,San Diego,Grant,No,No,0
+Nina Desai,Head of Toxicology,BioTechX,Paris,Public,Yes,No,1
+Laura Desai,Postdoctoral Fellow,NextWave Bio,Cambridge MA,Seed,Yes,Yes,0
+Olivia Iyer,Senior Scientist,NeoThera,Texas,Grant,Yes,No,1
+Michael Garcia,Senior Scientist,BioSphere,Germany,Grant,Yes,Yes,1
+Nina Wilson,Scientist II,OncoGenix,New Jersey,Series A,Yes,No,1
+Alex Brown,Head of Toxicology,HepatoTech,Bay Area,Series C,Yes,No,1
+Nina Brown,Director of Toxicology,BioTechX,Zurich,Public,No,Yes,1
+Sophie Smith,Director Safety Assessment,BioTechX,Basel,Series B,Yes,Yes,1
+Priya Rossi,Head of Toxicology,BioTechX,San Diego,Public,Yes,Yes,1
+Amit Rossi,Research Scientist,InVitroX,Germany,Series A,Yes,Yes,1
+Arjun Muller,Principal Scientist,PharmaNova,Paris,None,No,Yes,0
+Arjun Desai,Principal Scientist,PrecisionBio,Boston,Series B,No,Yes,1
+Amit Patel,Director Safety Assessment,PrecisionBio,UK Golden Triangle,Grant,Yes,No,0
+Maria Lee,Research Scientist,BioTechX,Bay Area,Seed,No,No,0
+Alex Rossi,Senior Scientist,DrugCore,Basel,Public,No,No,1
+Wei Rossi,Scientist II,NeoThera,Paris,Series C,No,No,0
+John Sharma,Postdoctoral Fellow,LiverDx,Texas,Grant,No,No,0
+Chen Verma,Director of Toxicology,InVitroX,Cambridge MA,Public,Yes,Yes,1
+Priya Mehta,Junior Scientist,DrugCore,Germany,Seed,No,No,0
+Wei Mehta,Principal Scientist,NeoThera,Texas,Seed,No,Yes,0
+Michael Kumar,VP Preclinical Research,LiverDx,Paris,Series C,No,No,1
+Chen Malhotra,VP Preclinical Research,NeoThera,Boston,Public,No,Yes,1
+Emily Desai,VP Preclinical Research,NeoThera,Paris,Seed,Yes,Yes,1
+Olivia Garcia,Principal Scientist,InVitroX,Zurich,Series B,No,Yes,1
+Alex Malhotra,Research Associate,HepatoTech,Paris,Series A,No,No,0
+Ananya Singh,Research Scientist,DrugCore,New Jersey,Public,No,No,1
+Sarah Patel,VP Preclinical Research,HepatoTech,New Jersey,Public,Yes,No,1
+Amit Garcia,Scientist II,BioSphere,New Jersey,Series B,Yes,No,1
+Priya Sharma,Research Associate,PrecisionBio,New Jersey,Series C,Yes,Yes,1
+Nina Patel,Postdoctoral Fellow,CellMatrix,India,Series B,Yes,Yes,0
+Wei Jain,Junior Scientist,PharmaNova,Cambridge MA,Grant,No,Yes,0
+Ananya Muller,Junior Scientist,BioTechX,UK Golden Triangle,Seed,No,No,0
+Sophie Verma,Research Scientist,PharmaNova,Germany,None,Yes,Yes,1
+Sophie Muller,Research Associate,DrugCore,Germany,Seed,No,Yes,0
+Nina Jain,Scientist II,NeoThera,Cambridge MA,None,No,No,0
+Olivia Johnson,Head of Toxicology,NextWave Bio,India,Grant,No,Yes,1
+Ananya Patel,Director Safety Assessment,OncoGenix,UK Golden Triangle,Grant,Yes,Yes,1
+Laura Malhotra,Scientist II,CellMatrix,UK Golden Triangle,Grant,No,Yes,1
+Maria Desai,Senior Scientist,BioTechX,New Jersey,None,No,Yes,0
+Chen Muller,Head of Preclinical Safety,LiverDx,Zurich,Series B,No,Yes,1
+Emily Smith,Head of Toxicology,PrecisionBio,Boston,Series C,No,Yes,1
+Sarah Nguyen,Senior Scientist,BioSphere,San Diego,None,Yes,No,0
+Amit Kumar,Research Fellow,CellMatrix,Boston,Series B,No,Yes,0
+Kevin Patel,Principal Scientist,BioTechX,Basel,Series B,No,No,1
+Alex Garcia,Head of Preclinical Safety,OncoGenix,Basel,Series C,No,Yes,1
+Priya Singh,VP Drug Safety,NeoThera,UK Golden Triangle,Series A,No,Yes,0
+Lucas Wilson,Scientist II,BioSphere,Cambridge MA,None,Yes,No,0
+Nina Malhotra,Head of Preclinical Safety,DrugCore,Paris,Series B,Yes,Yes,1
+John Singh,Director of Toxicology,NeoThera,Boston,Grant,Yes,Yes,1
+Chen Chen,Scientist II,BioSphere,Cambridge MA,Seed,No,No,0
+Maria Mehta,Junior Scientist,PrecisionBio,India,Public,No,Yes,1
+Chen Nguyen,Scientist II,HepatoTech,Germany,Grant,No,No,0
+Michael Lee,Senior Scientist,DrugCore,New Jersey,Series B,Yes,Yes,1
+Wei Iyer,Scientist II,CellMatrix,Basel,Series A,Yes,Yes,1
+Arjun Mehta,Research Scientist,PrecisionBio,San Diego,Series C,No,No,0
+Ravi Lee,Director of Toxicology,InVitroX,India,Series B,Yes,Yes,1
+Ananya Desai,Senior Scientist,NeoThera,San Diego,Series B,Yes,Yes,0
+Daniel Chen,VP Drug Safety,BioSphere,Germany,None,No,Yes,1
+Sophie Verma,Postdoctoral Fellow,LiverDx,Paris,Series C,Yes,Yes,1
+Sarah Garcia,VP Preclinical Research,BioSphere,Zurich,Seed,No,No,1
+Wei Singh,Head of Preclinical Safety,PharmaNova,San Diego,Seed,Yes,Yes,1
+Alex Sharma,Research Fellow,CellMatrix,Bay Area,None,No,No,0
+Kevin Singh,Principal Scientist,NeoThera,New Jersey,None,Yes,No,1
+Amit Jain,Research Scientist,BioTechX,Bay Area,None,No,Yes,0
+Sophie Verma,VP Drug Safety,NeoThera,New Jersey,Seed,No,Yes,1
+Laura Kumar,Director Safety Assessment,OncoGenix,Cambridge MA,Series A,Yes,No,1
+Michael Kumar,Principal Scientist,DrugCore,UK Golden Triangle,None,No,Yes,1
+Amit Brown,VP Drug Safety,CellMatrix,New Jersey,Series A,Yes,Yes,1
+Michael Johnson,Senior Scientist,NeoThera,UK Golden Triangle,Public,Yes,Yes,1
+Maria Muller,Research Scientist,HepatoTech,Basel,Grant,No,Yes,1
+Maria Singh,Head of Preclinical Safety,LiverDx,Texas,Seed,Yes,No,1
+Kevin Lee,Senior Scientist,DrugCore,Germany,Series C,No,No,0
+Wei Verma,Research Associate,NextWave Bio,Bay Area,Series B,No,No,0
+Daniel Desai,Senior Scientist,HepatoTech,Paris,Series A,Yes,No,1
+Kevin Kumar,Research Associate,PharmaNova,India,Public,No,No,0
+Wei Sharma,Postdoctoral Fellow,PharmaNova,Paris,Series B,Yes,No,0
+Ananya Sharma,Research Scientist,HepatoTech,Cambridge MA,None,Yes,Yes,1
+Ravi Desai,Principal Scientist,NextWave Bio,Basel,None,Yes,Yes,1
+Amit Malhotra,Research Scientist,PharmaNova,Bay Area,Seed,Yes,Yes,1
+Daniel Johnson,Head of Toxicology,PrecisionBio,San Diego,Series B,Yes,No,1
+Ananya Iyer,VP Preclinical Research,NextWave Bio,Paris,None,Yes,Yes,1
+Ananya Verma,Senior Scientist,NeoThera,Basel,Series C,Yes,Yes,1
+Nina Chen,Principal Scientist,NextWave Bio,Paris,Series A,Yes,No,1
+Ananya Wilson,Director of Toxicology,InVitroX,Cambridge MA,Seed,No,No,1
+Sophie Wilson,Postdoctoral Fellow,PharmaNova,Basel,Series B,No,No,0
+Sophie Chen,VP Drug Safety,PrecisionBio,Basel,Series A,Yes,Yes,1
+Arjun Lee,VP Drug Safety,LiverDx,Texas,Series C,Yes,No,1
+Emily Rossi,Junior Scientist,PharmaNova,Germany,Seed,No,No,0
+John Singh,VP Preclinical Research,OncoGenix,Paris,None,No,No,1
+Lucas Jain,Postdoctoral Fellow,PrecisionBio,New Jersey,None,No,Yes,0
+Lucas Smith,Principal Scientist,HepatoTech,Basel,None,No,Yes,0
+Michael Johnson,Principal Scientist,DrugCore,Basel,Series A,Yes,No,0
+Nina Johnson,Principal Scientist,HepatoTech,San Diego,Grant,No,No,0
+Amit Garcia,Senior Scientist,BioSphere,San Diego,Public,No,Yes,0
+Sarah Malhotra,Head of Preclinical Safety,DrugCore,India,None,No,No,1
+Michael Patel,Director Safety Assessment,NextWave Bio,Bay Area,Series A,No,Yes,1
+Michael Garcia,Research Associate,InVitroX,Cambridge MA,Grant,Yes,No,1
+Lucas Garcia,Research Scientist,HepatoTech,UK Golden Triangle,None,Yes,Yes,1
+Kevin Verma,Principal Scientist,DrugCore,Bay Area,Seed,Yes,No,1
+Chen Sharma,Research Scientist,DrugCore,New Jersey,None,No,Yes,0
+Sophie Muller,Postdoctoral Fellow,HepatoTech,Texas,Series B,No,Yes,0
+Michael Johnson,Head of Toxicology,NeoThera,Boston,Series A,Yes,No,1
+Sophie Mehta,Head of Toxicology,DrugCore,Texas,Series C,Yes,No,1
+Olivia Brown,Head of Toxicology,NeoThera,New Jersey,Series A,No,Yes,1
+Ananya Verma,Postdoctoral Fellow,DrugCore,Zurich,Public,No,Yes,0
+Amit Johnson,Director Safety Assessment,HepatoTech,Germany,Seed,Yes,No,1
+Emily Sharma,Principal Scientist,PharmaNova,Cambridge MA,Grant,Yes,Yes,1
+Michael Wilson,Research Scientist,OncoGenix,New Jersey,Grant,No,Yes,1
+Laura Wilson,VP Drug Safety,BioSphere,Cambridge MA,Grant,No,Yes,1
+Michael Verma,Head of Toxicology,BioSphere,UK Golden Triangle,Series C,No,Yes,1
+Arjun Iyer,Head of Preclinical Safety,DrugCore,Paris,Series A,Yes,No,0
+Chen Brown,Director Safety Assessment,InVitroX,Cambridge MA,Series C,Yes,Yes,1
+Michael Rossi,Principal Scientist,DrugCore,Texas,Series A,No,No,1
+Priya Rossi,Senior Scientist,PharmaNova,San Diego,Series B,Yes,Yes,0
+Daniel Sharma,Head of Preclinical Safety,NextWave Bio,Germany,None,No,Yes,1
+Maria Rossi,Junior Scientist,PrecisionBio,Texas,Grant,No,Yes,1
+Sarah Mehta,Research Fellow,NextWave Bio,New Jersey,None,No,No,0
+Wei Verma,Senior Scientist,BioSphere,Bay Area,Seed,No,Yes,0
+Sarah Mehta,Director of Toxicology,PrecisionBio,Germany,Series C,No,No,0
+Nina Sharma,Research Scientist,NextWave Bio,San Diego,None,Yes,No,0
+Lucas Kumar,Postdoctoral Fellow,CellMatrix,New Jersey,Series B,No,No,0
+Sophie Lee,Research Fellow,LiverDx,Basel,Seed,No,Yes,0
+Alex Muller,Senior Scientist,OncoGenix,Texas,Seed,Yes,No,1
+Ravi Smith,Research Fellow,DrugCore,Zurich,Series B,Yes,Yes,0
+Chen Smith,VP Drug Safety,NextWave Bio,Bay Area,Seed,Yes,No,0
+Olivia Malhotra,Research Fellow,PharmaNova,Paris,None,Yes,Yes,1
+Alex Wilson,VP Preclinical Research,NeoThera,Basel,None,Yes,Yes,1
+Michael Smith,VP Drug Safety,LiverDx,San Diego,Series A,Yes,Yes,1
+Olivia Desai,VP Drug Safety,NeoThera,New Jersey,Grant,No,Yes,0
+Maria Malhotra,Postdoctoral Fellow,LiverDx,Basel,Seed,No,No,0
+Laura Garcia,Director of Toxicology,PrecisionBio,Paris,Public,Yes,No,1
+Ananya Malhotra,Scientist II,CellMatrix,UK Golden Triangle,None,No,No,1
+Michael Nguyen,Senior Scientist,HepatoTech,Zurich,Seed,No,Yes,1
+Sarah Patel,Junior Scientist,OncoGenix,Texas,Series C,Yes,No,0
+Amit Desai,Scientist II,DrugCore,San Diego,None,No,Yes,0
+Laura Lee,Research Scientist,BioSphere,Basel,Seed,No,Yes,0
+Ananya Lee,Research Scientist,PrecisionBio,Paris,Series C,No,Yes,1
+Michael Chen,Head of Preclinical Safety,BioSphere,Paris,Public,Yes,Yes,1
+John Verma,VP Preclinical Research,DrugCore,Paris,Series A,No,No,0
+Maria Singh,Junior Scientist,LiverDx,New Jersey,Public,Yes,Yes,1
+Lucas Brown,Research Fellow,NextWave Bio,Zurich,Series A,Yes,No,0
+Wei Mehta,Senior Scientist,BioTechX,Cambridge MA,Seed,No,Yes,0
+Olivia Jain,Director of Toxicology,LiverDx,Texas,None,No,Yes,1
+Arjun Lee,VP Preclinical Research,LiverDx,Bay Area,Grant,Yes,Yes,1
+Amit Verma,Director of Toxicology,InVitroX,India,Seed,No,Yes,1
+Priya Chen,Research Fellow,NextWave Bio,Cambridge MA,Seed,Yes,No,1
+Priya Patel,Head of Toxicology,OncoGenix,Germany,Series A,Yes,No,1
+Priya Iyer,Head of Preclinical Safety,HepatoTech,San Diego,Series C,No,Yes,1
+Maria Lee,Research Associate,NextWave Bio,India,None,Yes,Yes,0
+Lucas Desai,Research Scientist,InVitroX,Basel,Grant,No,No,0
+Michael Johnson,Senior Scientist,LiverDx,India,Series B,Yes,No,1
+Daniel Rossi,VP Drug Safety,DrugCore,Paris,None,No,Yes,1
+John Desai,Research Fellow,NeoThera,Cambridge MA,Series C,No,No,0
+Olivia Iyer,Scientist II,LiverDx,Bay Area,None,No,No,0
+Lucas Garcia,Principal Scientist,PharmaNova,UK Golden Triangle,Seed,Yes,Yes,1
+Kevin Singh,Director of Toxicology,HepatoTech,Bay Area,Public,Yes,Yes,1
+Sophie Smith,Research Associate,PharmaNova,Bay Area,Series A,No,No,0
+Olivia Lee,Scientist II,InVitroX,UK Golden Triangle,Seed,No,No,0
+Alex Desai,Senior Scientist,LiverDx,New Jersey,Seed,Yes,Yes,1
+John Johnson,Principal Scientist,DrugCore,Germany,None,Yes,Yes,1
+Sarah Malhotra,Senior Scientist,DrugCore,Zurich,None,No,No,0
+Arjun Iyer,Research Scientist,BioSphere,Basel,Seed,No,Yes,0
+Ravi Kumar,Director of Toxicology,BioSphere,Basel,Public,No,No,0
+Chen Sharma,Research Associate,DrugCore,Paris,Series A,No,No,0
+Alex Smith,Principal Scientist,DrugCore,Boston,Grant,No,Yes,1
+Maria Malhotra,Senior Scientist,BioTechX,Germany,None,No,Yes,0
+Ravi Mehta,Principal Scientist,OncoGenix,India,Seed,No,Yes,0
+Nina Garcia,Senior Scientist,InVitroX,Cambridge MA,Public,Yes,No,1
+Sophie Chen,Director Safety Assessment,HepatoTech,Paris,Series B,Yes,Yes,1
+Amit Malhotra,Senior Scientist,PrecisionBio,San Diego,Grant,No,Yes,0
+Priya Wilson,Director of Toxicology,PrecisionBio,Basel,None,Yes,Yes,1
+John Rossi,Head of Toxicology,NeoThera,Texas,Public,Yes,No,0
+Wei Muller,Scientist II,OncoGenix,Bay Area,Series B,Yes,Yes,1
+Laura Patel,Research Scientist,OncoGenix,New Jersey,Seed,No,Yes,1
+Daniel Smith,Scientist II,DrugCore,Texas,Series B,No,No,0
+Sophie Johnson,Principal Scientist,PharmaNova,Cambridge MA,Seed,No,Yes,1
+Ananya Singh,Research Associate,DrugCore,Germany,Grant,Yes,Yes,1
+Sarah Malhotra,Research Scientist,OncoGenix,Zurich,Series C,Yes,No,1
+Sarah Wilson,Principal Scientist,NeoThera,Texas,Series A,No,No,1
+Olivia Johnson,Senior Scientist,NeoThera,Cambridge MA,Grant,No,Yes,0
+Lucas Chen,Director of Toxicology,PharmaNova,Boston,Series B,No,Yes,1
+Ananya Iyer,Scientist II,DrugCore,Paris,Series B,Yes,No,0
+Sarah Singh,Director of Toxicology,BioTechX,Bay Area,Series C,No,No,1
+Lucas Smith,Director of Toxicology,DrugCore,Bay Area,Series C,Yes,Yes,1
+Alex Johnson,Director Safety Assessment,CellMatrix,San Diego,Series C,Yes,Yes,1
+Daniel Chen,Scientist II,LiverDx,New Jersey,Grant,No,Yes,0
+Michael Chen,Director of Toxicology,BioSphere,Texas,None,No,Yes,1
+Michael Desai,Junior Scientist,BioSphere,Bay Area,Grant,No,No,0
+Alex Mehta,Head of Preclinical Safety,CellMatrix,Texas,None,Yes,No,1
+Maria Sharma,Senior Scientist,OncoGenix,Germany,Series A,No,No,0
+Michael Verma,Head of Preclinical Safety,PrecisionBio,Paris,Grant,Yes,No,1
+Sophie Verma,Senior Scientist,LiverDx,UK Golden Triangle,Seed,Yes,Yes,1
+Maria Muller,Director of Toxicology,InVitroX,Zurich,Series B,Yes,Yes,1
+Priya Brown,Scientist II,NeoThera,Boston,Series B,Yes,Yes,1
+John Rossi,Scientist II,BioTechX,Paris,Series B,No,Yes,1
+Kevin Singh,Research Associate,PharmaNova,Zurich,Series A,No,No,0
+Ananya Sharma,Postdoctoral Fellow,CellMatrix,Basel,Public,No,Yes,0
+Olivia Smith,Scientist II,BioSphere,Zurich,Series A,Yes,No,1
+Wei Garcia,Scientist II,CellMatrix,UK Golden Triangle,None,No,Yes,0
+Arjun Mehta,VP Preclinical Research,OncoGenix,Texas,Seed,No,No,0
+Chen Brown,Head of Preclinical Safety,NextWave Bio,UK Golden Triangle,Seed,No,Yes,1
+Ravi Johnson,Head of Preclinical Safety,PharmaNova,New Jersey,Seed,No,No,0
+Amit Malhotra,VP Preclinical Research,PharmaNova,New Jersey,Series A,No,Yes,0
+John Garcia,Senior Scientist,PharmaNova,UK Golden Triangle,Seed,No,No,0
+Priya Desai,VP Preclinical Research,BioSphere,San Diego,Seed,No,No,1
+Emily Lee,Junior Scientist,CellMatrix,Texas,Public,No,No,0
+Ananya Smith,Director of Toxicology,InVitroX,UK Golden Triangle,Series C,No,Yes,1
+John Mehta,Director Safety Assessment,NextWave Bio,UK Golden Triangle,Series B,Yes,Yes,1
+Emily Smith,VP Preclinical Research,NeoThera,Cambridge MA,None,No,Yes,1
+Ravi Patel,Postdoctoral Fellow,LiverDx,Bay Area,Grant,No,Yes,0
+Laura Malhotra,Head of Toxicology,HepatoTech,San Diego,Series B,No,Yes,1
+Ravi Sharma,Postdoctoral Fellow,OncoGenix,Paris,None,No,Yes,0
+Ravi Smith,Head of Preclinical Safety,LiverDx,New Jersey,None,No,No,1
+Sophie Mehta,Postdoctoral Fellow,CellMatrix,Texas,Series C,No,Yes,1
+Sarah Verma,Research Scientist,DrugCore,India,None,No,No,0
+Arjun Iyer,Research Scientist,LiverDx,Zurich,Seed,Yes,Yes,0
+Amit Mehta,Research Associate,InVitroX,Texas,Series B,No,Yes,0
+John Lee,Junior Scientist,PrecisionBio,Bay Area,Series C,Yes,No,1
+Priya Johnson,Research Fellow,DrugCore,Zurich,Seed,Yes,No,0
+Chen Malhotra,Director Safety Assessment,OncoGenix,Boston,None,Yes,Yes,1
+Arjun Johnson,Head of Preclinical Safety,OncoGenix,Texas,Series A,Yes,No,1
+Amit Lee,Scientist II,PharmaNova,Bay Area,None,Yes,No,1
+Sophie Wilson,VP Preclinical Research,NextWave Bio,Texas,Seed,Yes,Yes,1
+Emily Rossi,Scientist II,PharmaNova,India,Grant,No,Yes,0
+Emily Desai,Principal Scientist,LiverDx,Cambridge MA,Public,No,Yes,0
+Emily Patel,Research Fellow,CellMatrix,Paris,None,No,No,0
+Nina Sharma,Scientist II,NeoThera,UK Golden Triangle,Series A,Yes,No,1
+Michael Desai,Director of Toxicology,NeoThera,Paris,Grant,Yes,No,1
+Chen Patel,Research Associate,BioTechX,San Diego,Grant,No,No,0
+Maria Chen,VP Drug Safety,CellMatrix,New Jersey,Series C,No,No,1
+Maria Smith,Principal Scientist,InVitroX,Bay Area,Series A,No,No,0
+John Muller,Director Safety Assessment,PharmaNova,Paris,Seed,No,Yes,1
+Emily Iyer,VP Preclinical Research,InVitroX,Zurich,Series B,No,Yes,1
+Arjun Patel,Scientist II,BioSphere,Paris,Series B,Yes,Yes,1
+Chen Smith,Principal Scientist,BioTechX,Bay Area,Grant,Yes,Yes,0
+Priya Muller,Postdoctoral Fellow,CellMatrix,Bay Area,Seed,No,Yes,0
+Emily Muller,Research Associate,HepatoTech,Texas,Grant,Yes,Yes,1
+Chen Patel,Research Fellow,CellMatrix,UK Golden Triangle,Series B,No,No,0
+Kevin Kumar,Principal Scientist,NextWave Bio,New Jersey,Grant,No,No,1
+Ananya Garcia,Scientist II,BioSphere,India,None,Yes,No,0
+Sarah Verma,Director of Toxicology,PrecisionBio,Paris,Series B,Yes,No,1
+Ravi Brown,Director Safety Assessment,BioSphere,Cambridge MA,Grant,No,Yes,1
+Nina Malhotra,Research Fellow,PrecisionBio,Basel,Series B,No,Yes,0
+Chen Johnson,Research Scientist,NextWave Bio,Basel,Public,Yes,Yes,1
+Kevin Wilson,Director of Toxicology,PrecisionBio,Basel,Seed,No,No,0
+Emily Kumar,Director of Toxicology,OncoGenix,Cambridge MA,None,No,Yes,0
+Michael Rossi,Director of Toxicology,OncoGenix,Boston,None,Yes,Yes,1
+Arjun Nguyen,Director Safety Assessment,PrecisionBio,India,Seed,Yes,Yes,1
+Sophie Sharma,Principal Scientist,InVitroX,Germany,Public,No,No,0
+Nina Sharma,VP Preclinical Research,OncoGenix,Texas,Grant,Yes,Yes,1
+Daniel Iyer,Research Fellow,BioSphere,Boston,Series A,No,No,0
+Michael Chen,Research Associate,DrugCore,Zurich,None,No,Yes,0
+Olivia Sharma,Principal Scientist,CellMatrix,San Diego,Series B,No,No,0
+Wei Wilson,VP Drug Safety,DrugCore,San Diego,Seed,Yes,Yes,1
+Wei Wilson,Research Scientist,CellMatrix,Bay Area,Seed,No,No,0
+Arjun Lee,Principal Scientist,BioSphere,Germany,Public,Yes,No,0
+Amit Malhotra,Junior Scientist,DrugCore,Cambridge MA,Seed,No,Yes,0
+Laura Wilson,Senior Scientist,NeoThera,Basel,Grant,No,Yes,0
+Wei Wilson,Research Fellow,NextWave Bio,Zurich,Seed,Yes,Yes,1
+Daniel Rossi,Research Fellow,HepatoTech,New Jersey,Series C,No,Yes,1
+Kevin Iyer,Senior Scientist,BioSphere,Germany,Public,Yes,Yes,0
+Michael Malhotra,Head of Preclinical Safety,NextWave Bio,New Jersey,Public,Yes,No,0
+Sophie Singh,Research Fellow,InVitroX,Bay Area,None,Yes,No,1
+Sophie Rossi,Senior Scientist,InVitroX,Bay Area,Series B,No,No,0
+Olivia Johnson,Research Associate,BioTechX,Germany,Series A,Yes,Yes,1
+Wei Mehta,Senior Scientist,OncoGenix,Basel,Series A,No,Yes,0
+Sophie Rossi,Principal Scientist,NextWave Bio,Boston,Grant,No,No,1
+Priya Muller,Head of Preclinical Safety,LiverDx,Cambridge MA,None,No,No,1
+Kevin Chen,VP Drug Safety,DrugCore,Cambridge MA,Series B,Yes,Yes,1
+Arjun Verma,Senior Scientist,CellMatrix,Paris,Public,No,Yes,1
+Lucas Patel,Research Associate,PharmaNova,San Diego,Series A,No,Yes,1
+Daniel Smith,Research Fellow,NeoThera,Germany,Grant,No,Yes,0
+Priya Chen,Director of Toxicology,BioTechX,San Diego,Seed,Yes,No,1
+Ravi Mehta,Director of Toxicology,BioSphere,India,Series B,Yes,Yes,1
+Michael Rossi,Research Scientist,OncoGenix,Basel,Public,No,No,0
+Laura Brown,Scientist II,NeoThera,Zurich,Series A,No,No,0
+Priya Malhotra,Research Scientist,DrugCore,New Jersey,None,Yes,Yes,1
+Ananya Iyer,VP Drug Safety,HepatoTech,Germany,None,No,Yes,1
+Emily Mehta,Scientist II,NeoThera,Cambridge MA,Series A,Yes,Yes,1
+Amit Singh,VP Drug Safety,NeoThera,Texas,Seed,Yes,Yes,1
+Michael Iyer,Scientist II,NeoThera,Cambridge MA,Grant,Yes,Yes,0
+Nina Singh,Senior Scientist,NeoThera,Basel,None,No,No,0
+Emily Malhotra,Director Safety Assessment,CellMatrix,Germany,Series C,Yes,Yes,1
+Amit Muller,Senior Scientist,HepatoTech,Bay Area,None,No,Yes,1
+Amit Kumar,Research Fellow,PrecisionBio,Cambridge MA,Grant,No,Yes,1
+Ravi Desai,Research Fellow,CellMatrix,Texas,Series C,No,Yes,0
+Priya Mehta,Research Scientist,LiverDx,Cambridge MA,Public,Yes,Yes,1
+Arjun Garcia,Director of Toxicology,OncoGenix,Cambridge MA,Series B,Yes,Yes,0
+Ananya Rossi,VP Drug Safety,BioTechX,Cambridge MA,Grant,No,No,0
+Sophie Rossi,VP Drug Safety,BioSphere,Bay Area,Series C,No,No,1
+Arjun Muller,Research Fellow,NextWave Bio,Cambridge MA,Series C,No,No,1
+Chen Garcia,Principal Scientist,PharmaNova,UK Golden Triangle,None,No,Yes,0
+Michael Kumar,Junior Scientist,PharmaNova,Texas,Seed,No,No,0
+Priya Singh,Director of Toxicology,NeoThera,Germany,Public,No,Yes,1
+Maria Smith,Postdoctoral Fellow,OncoGenix,Basel,Series C,No,No,0
+Sophie Chen,Research Fellow,PharmaNova,UK Golden Triangle,Seed,No,Yes,0
+Priya Smith,Scientist II,NeoThera,Boston,Grant,No,Yes,0
+Daniel Smith,Research Associate,InVitroX,Cambridge MA,Public,No,No,0
+Wei Rossi,Principal Scientist,CellMatrix,Cambridge MA,Grant,Yes,Yes,1
+Emily Malhotra,Director Safety Assessment,HepatoTech,India,Public,Yes,Yes,1
+Sarah Smith,Research Scientist,BioTechX,Boston,Series A,No,No,1
+Sophie Verma,Principal Scientist,DrugCore,Cambridge MA,Series A,Yes,No,1
+Laura Malhotra,VP Preclinical Research,HepatoTech,Zurich,Series B,Yes,Yes,1
+Sarah Brown,Head of Preclinical Safety,CellMatrix,Paris,None,No,No,1
+Chen Wilson,Head of Preclinical Safety,CellMatrix,Boston,Public,Yes,Yes,1
+Lucas Mehta,VP Drug Safety,PrecisionBio,Germany,Series B,No,No,0
+Laura Garcia,Head of Preclinical Safety,InVitroX,India,Series A,No,Yes,1
+Wei Nguyen,Head of Preclinical Safety,BioSphere,San Diego,Series A,Yes,No,1
+Kevin Lee,Postdoctoral Fellow,BioSphere,San Diego,Series C,No,Yes,0
+John Wilson,Research Fellow,NeoThera,Paris,None,Yes,Yes,1
+Arjun Mehta,Postdoctoral Fellow,NeoThera,Zurich,Series B,No,No,0
+Wei Iyer,Director Safety Assessment,OncoGenix,UK Golden Triangle,Series C,No,Yes,1
+Daniel Lee,Postdoctoral Fellow,NeoThera,Boston,Public,No,No,0
+Kevin Lee,Scientist II,PharmaNova,Boston,Series A,No,No,0
+Alex Brown,Principal Scientist,HepatoTech,Texas,Series B,Yes,Yes,1
+Priya Patel,VP Drug Safety,PrecisionBio,UK Golden Triangle,Series A,Yes,No,1
+Laura Iyer,VP Drug Safety,NextWave Bio,India,Series A,Yes,Yes,1
+Olivia Kumar,Director of Toxicology,HepatoTech,Basel,Series B,No,Yes,1
+Priya Rossi,VP Drug Safety,HepatoTech,Germany,None,No,Yes,1
+Michael Rossi,Head of Toxicology,OncoGenix,New Jersey,Series C,No,Yes,1
+Alex Brown,Scientist II,DrugCore,New Jersey,Series C,Yes,Yes,1
+Kevin Muller,Head of Toxicology,CellMatrix,New Jersey,Series C,Yes,Yes,1
+Ravi Johnson,Research Scientist,LiverDx,UK Golden Triangle,Grant,Yes,No,1
+Ananya Verma,Postdoctoral Fellow,OncoGenix,New Jersey,Grant,No,No,1
+Ravi Patel,Research Scientist,HepatoTech,Paris,Seed,No,No,0
+Ananya Smith,Head of Toxicology,BioSphere,Germany,Series C,Yes,Yes,1
+Chen Johnson,Senior Scientist,NeoThera,Paris,Grant,Yes,No,0
+Chen Malhotra,Principal Scientist,BioSphere,Basel,Series C,No,No,1
+Priya Nguyen,Director of Toxicology,BioTechX,India,Series A,Yes,Yes,1
+Sarah Desai,Senior Scientist,HepatoTech,Germany,Series C,No,No,0
+Sarah Brown,Senior Scientist,InVitroX,Zurich,None,Yes,Yes,1
+Olivia Nguyen,Principal Scientist,CellMatrix,Paris,Series C,Yes,Yes,1
+John Sharma,Director Safety Assessment,HepatoTech,Texas,Series A,Yes,No,1
+Lucas Muller,Director Safety Assessment,BioTechX,San Diego,Series C,Yes,Yes,1
+Kevin Iyer,Research Fellow,InVitroX,Basel,Public,Yes,No,0
+Kevin Jain,VP Preclinical Research,CellMatrix,Texas,Grant,Yes,Yes,1
+Ravi Nguyen,Principal Scientist,DrugCore,Texas,Seed,No,No,1
+John Singh,Principal Scientist,LiverDx,Germany,Grant,No,No,0
+Emily Garcia,Head of Toxicology,PharmaNova,Paris,Series A,Yes,No,0
+Sarah Smith,VP Preclinical Research,OncoGenix,Zurich,Seed,Yes,No,1
+Ravi Muller,Research Fellow,CellMatrix,Germany,Series A,No,Yes,0
+John Jain,Senior Scientist,InVitroX,Basel,Series C,Yes,No,0
+Arjun Iyer,Director Safety Assessment,NeoThera,Cambridge MA,Series C,Yes,No,1
+Arjun Jain,Senior Scientist,InVitroX,Cambridge MA,Seed,Yes,Yes,1
+Michael Jain,VP Preclinical Research,PrecisionBio,India,None,No,Yes,1
+Ravi Jain,Principal Scientist,PharmaNova,Bay Area,Public,No,Yes,0
+Nina Sharma,Postdoctoral Fellow,NeoThera,UK Golden Triangle,Public,Yes,Yes,1
+Laura Kumar,Postdoctoral Fellow,InVitroX,Germany,Series C,Yes,No,0
+Alex Smith,Head of Toxicology,LiverDx,Texas,Grant,No,No,0
+Nina Patel,Postdoctoral Fellow,OncoGenix,Basel,Series A,No,Yes,0
+Chen Kumar,Scientist II,LiverDx,Germany,None,No,Yes,0
+Lucas Kumar,Senior Scientist,InVitroX,Texas,Series A,No,Yes,1
+Kevin Wilson,Postdoctoral Fellow,PrecisionBio,UK Golden Triangle,Series A,Yes,No,0
+Michael Desai,Research Associate,LiverDx,New Jersey,Series A,Yes,No,1
+John Wilson,Senior Scientist,BioSphere,New Jersey,Series A,No,Yes,0
